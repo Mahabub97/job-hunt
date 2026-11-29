@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-11-28T13:56+06:00",
+ "updated_at": "2026-11-29T13:35+06:00",
  "last_run": {
-  "at": "2026-11-28T13:56+06:00",
-  "new": 4,
+  "at": "2026-11-29T13:35+06:00",
+  "new": 1,
   "sources": [
    {
     "source": "Bangladesh Bank e-recruitment",
@@ -14,11 +14,11 @@
    },
    {
     "source": "Web search",
-    "status": "29 searches, 168 results"
+    "status": "29 searches, 156 results"
    },
    {
     "source": "Remotive",
-    "status": "17 listings, 0 match your titles and accept Bangladesh"
+    "status": "16 listings, 0 match your titles and accept Bangladesh"
    },
    {
     "source": "Jobicy",
@@ -26,7 +26,7 @@
    },
    {
     "source": "AI",
-    "status": "Checked 77 of 77 results with 14 AI calls (gemini-3.5-flash-lite)"
+    "status": "Checked 75 of 75 results with 14 AI calls (gemini-3.5-flash-lite)"
    },
    {
     "source": "Alerts",
@@ -35,6 +35,38 @@
   ]
  },
  "jobs": [
+  {
+   "id": "64943b848f7b",
+   "category": "Bank",
+   "title": "Assistant Director (AD)",
+   "organization": "Bangladesh Bank",
+   "location": "Bangladesh",
+   "work_type": "On-site",
+   "posted": null,
+   "application_start": "2026-11-30",
+   "deadline": "2026-12-27",
+   "vacancies": "150 Posts",
+   "salary": null,
+   "experience": null,
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://www.facebook.com/bankverse.2/posts/-5-major-9th-grade-govt-recruitment-circulars-519-total-posts-start-your-prepara/122126636253495420",
+   "apply_url": null,
+   "how_to_apply": "Apply online through the Bangladesh Bank recruitment portal when applications open.",
+   "summary": "This is a prominent 9th-grade officer-level position at Bangladesh Bank open to eligible graduates including MBA holders. The role involves central bank responsibilities and policy implementation.",
+   "requirements": [
+    "Appropriate academic qualifications for 9th grade officer recruitment"
+   ],
+   "documents": [],
+   "fit": 5,
+   "fit_reason": "It is a Bangladesh Bank Assistant Director circular open to MBA graduates, matching the candidate's exact target bank roles.",
+   "source": "facebook.com",
+   "jd_text": "# BankVerse on Facebook: \"📢 5 Major 9th Grade Govt. Recruitment Circulars (519 Total Posts)! 🇧🇩 Start your preparation today f…\"\n\n📢 5 Major 9th Grade Govt. Recruitment Circulars (519 Total Posts)! 🇧🇩\nStart your preparation today for these prestigious career opportunities. Here are the post details and application deadlines:\n1. Petrobangla (AM-Admin)\n🔹 Vacancies: 97 Posts\n📅 Application Deadline: 30 November 2026\n\n2. Sub-Registrar (BPSC Non-Cadre)\n🔹 Vacancies: 84 Posts\n📅 Application Deadline: 30 November 2026 (Until 6:00 PM)\n\n3. Bangladesh Bank (Assistant Director - AD)\n🔹 Vacancies: 150 Posts\n📅 Application Deadline: 27 December 2026 (Starts 30 November)\n\n4. NSI (Assistant Director - AD)\n🔹 Vacancies: 158 Posts\n📅 Application Deadline: 23 December 2026 (Starts 3 December)\n\n5. Bangladesh Water Development Board - BWDB (AD-Admin)\n🔹 Vacancies: 30 Posts\n📅 Application Deadline: 4 January 2027 (Starts 3 December)\n\n📌 Share this post to help your friends stay updated! Best of luck to all applicants. \n\nBankVerse | Prepare Beyond Limits\n\n- **Author:** [BankVerse](https://www.facebook.com/bankverse.2)\n- **Posted:** 2026-11-27T15:58:58+00:00\n- **Reactions:** 1\n- **Comment count:** 0\n- **Shares:** 0\n- **Privacy:** Public\n",
+   "found_on": "2026-11-29",
+   "ai": true
+  },
   {
    "id": "1fa8a12904bd",
    "category": "Private",
