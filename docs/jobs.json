@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-11-29T13:35+06:00",
+ "updated_at": "2026-11-30T14:34+06:00",
  "last_run": {
-  "at": "2026-11-29T13:35+06:00",
-  "new": 1,
+  "at": "2026-11-30T14:34+06:00",
+  "new": 2,
   "sources": [
    {
     "source": "Bangladesh Bank e-recruitment",
@@ -14,7 +14,7 @@
    },
    {
     "source": "Web search",
-    "status": "29 searches, 156 results"
+    "status": "29 searches, 154 results"
    },
    {
     "source": "Remotive",
@@ -26,7 +26,7 @@
    },
    {
     "source": "AI",
-    "status": "Checked 75 of 75 results with 14 AI calls (gemini-3.5-flash-lite)"
+    "status": "Checked 45 of 45 results with 9 AI calls (gemini-3.5-flash-lite)"
    },
    {
     "source": "Alerts",
@@ -35,6 +35,70 @@
   ]
  },
  "jobs": [
+  {
+   "id": "0c8ea64f33bb",
+   "category": "Bank",
+   "title": "Assistant Director (9th Grade)",
+   "organization": "Bangladesh Bank",
+   "location": "Bangladesh",
+   "work_type": "On-site",
+   "posted": null,
+   "application_start": "2026-11-30",
+   "deadline": null,
+   "vacancies": "150",
+   "salary": null,
+   "experience": null,
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://www.instagram.com/p/DgT7yjfiAUd",
+   "apply_url": null,
+   "how_to_apply": "Apply online through the Bangladesh Bank recruitment portal as per the circular instructions.",
+   "summary": "Bangladesh Bank has announced a recruitment circular for 150 Assistant Director positions at grade 9. The application process opens on November 30, 2026.",
+   "requirements": [
+    "Educational qualifications as per Bangladesh Bank recruitment rules for Assistant Director"
+   ],
+   "documents": [],
+   "fit": 5,
+   "fit_reason": "This is a direct Bangladesh Bank Assistant Director recruitment circular which is a top-tier bank/government target for an MBA graduate.",
+   "source": "instagram.com",
+   "jd_text": "বাংলাদেশ ব্যাংকের সহকারী পরিচালক (AD) ১৫০ পদের নিয়োগ বিজ্ঞপ্তি! ⏰ আবেদন শুরু: ৩০ নভেম্বর,",
+   "found_on": "2026-11-30",
+   "ai": true
+  },
+  {
+   "id": "52b4a782fdef",
+   "category": "Government",
+   "title": "Assistant Director",
+   "organization": "Prime Minister's Office",
+   "location": "Bangladesh",
+   "work_type": "On-site",
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": "158",
+   "salary": "44,000-1,05,900 Taka (Grade-9)",
+   "experience": null,
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://www.ittefaq.com.bd/823434/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A7%AD%E0%A7%AA%E0%A7%AC-%E0%A6%AA%E0%A6%A6%E0%A7%87-%E0%A6%AC%E0%A7%9C-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97-%E0%A6%86%E0%A6%AC%E0%A7%87%E0%A6%A6%E0%A6%A8",
+   "apply_url": null,
+   "how_to_apply": "Follow the application link and instructions provided in the original job circular.",
+   "summary": "The Prime Minister's Office has issued a major recruitment notification for 746 vacancies across multiple posts, including 158 Assistant Director positions in Grade 9. Selected candidates will receive a salary according to the 9th grade scale.",
+   "requirements": [
+    "Appropriate academic qualifications for Grade-9 Assistant Director posts"
+   ],
+   "documents": [],
+   "fit": 5,
+   "fit_reason": "This is a 9th-grade government Assistant Director position open to graduates like BBA/MBA holders.",
+   "source": "ittefaq.com.bd",
+   "jd_text": "পদের নাম ও সংখ্যা: সহকারী পরিচালক ১৫৮টি. বেতন স্কেল: ৪৪,০০০-১,০৫,৯০০ টাকা (গ্রেড-৯)",
+   "found_on": "2026-11-30",
+   "ai": true
+  },
   {
    "id": "64943b848f7b",
    "category": "Bank",
