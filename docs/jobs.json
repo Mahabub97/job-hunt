@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-01T22:11+06:00",
+ "updated_at": "2026-12-03T03:39+06:00",
  "last_run": {
-  "at": "2026-12-01T22:11+06:00",
-  "new": 4,
+  "at": "2026-12-03T03:39+06:00",
+  "new": 3,
   "sources": [
    {
     "source": "Bangladesh Bank e-recruitment",
@@ -26,11 +26,7 @@
    },
    {
     "source": "AI",
-    "status": "gemini-3.5-flash-lite: reply wasn’t readable"
-   },
-   {
-    "source": "AI",
-    "status": "Checked 69 of 69 results with 14 AI calls (gemini-3.1-flash-lite, gemini-3.5-flash-lite)"
+    "status": "Checked 103 of 103 results with 20 AI calls (gemini-3.5-flash-lite)"
    },
    {
     "source": "Alerts",
@@ -39,6 +35,106 @@
   ]
  },
  "jobs": [
+  {
+   "id": "c9decde1690f",
+   "category": "Private",
+   "title": "Senior Product Manager, Vendor Products",
+   "organization": "Field Nation",
+   "location": "Dhaka",
+   "work_type": "On-site",
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": "BDT 250,000 - 320,000 (monthly)",
+   "experience": "5+ years in Product Management",
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://jobbangla.bd/en/jobs/senior-product-manager-vendor-products-1796138676770",
+   "apply_url": null,
+   "how_to_apply": "Apply through the job link provided on JobBangla.",
+   "summary": "This role is for a Senior Product Manager focusing on vendor products at Field Nation based in Dhaka. The candidate will lead product strategy, feature development, and execution for vendor-facing tools.",
+   "requirements": [
+    "5+ years in Product Management",
+    "Experience in digital product scaling",
+    "Strong communication and leadership skills"
+   ],
+   "documents": [
+    "Resume"
+   ],
+   "fit": 5,
+   "fit_reason": "It is an on-site Senior Product Manager role in Dhaka, matching the candidate's exact experience level and background.",
+   "source": "jobbangla.bd",
+   "jd_text": "Company: Field Nation ; Location: Dhaka ; Job type: Full Time ; Salary: BDT 250,000 - 320,000 (monthly) ; Experience: 5+ years in Product Management",
+   "found_on": "2026-12-03",
+   "ai": true
+  },
+  {
+   "id": "847368243266",
+   "category": "Bank",
+   "title": "Senior Officer",
+   "organization": "ONE Bank PLC",
+   "location": "Bangladesh",
+   "work_type": "On-site",
+   "posted": "2026-11-29",
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": null,
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://www.facebook.com/groups/365768087638588/posts/2148514676030578",
+   "apply_url": "https://bdjobs.com/h/details/1560136?ln=1",
+   "how_to_apply": "Apply online through the provided Bdjobs link.",
+   "summary": "ONE Bank PLC is hiring for a Senior Officer position. Candidates can view the full job circular and requirements on Bdjobs.",
+   "requirements": [],
+   "documents": [],
+   "fit": 4,
+   "fit_reason": "It is a senior officer banking role in Bangladesh which matches the candidate's interest in bank officer positions.",
+   "source": "facebook.com",
+   "jd_text": "# Banking News on Facebook: \"#job opportunity #Senior officer #one Bank\"\n\n#job opportunity\n#Senior officer\n#one Bank\n\n- **Author:** Banking News\n- **Group:** [Banking information group of Bangladesh](https://www.facebook.com/groups/365768087638588/)\n- **Posted:** 2026-11-29T17:53:33+00:00\n- **Shared link:** [Team Leader (Outbound Sales Team), Senior Officer-Principal Officer, Contact Center : ONE Bank PLC || Bdjobs.com](https://bdjobs.com/h/details/1560136?ln=1)\n- **Links:** <https://bdjobs.com/h/details/1560136?ln=1>\n- **Reactions:** 0\n- **Comment count:** 0\n- **Shares:** 0\n- **Privacy:** Public group\n",
+   "found_on": "2026-12-03",
+   "ai": true
+  },
+  {
+   "id": "d47c34deef0b",
+   "category": "Bank",
+   "title": "Regional Manager, Distribution, Digital Banking (SEO-SAVP)",
+   "organization": "City Bank",
+   "location": "Bangladesh",
+   "work_type": null,
+   "posted": "2026-11-29",
+   "application_start": null,
+   "deadline": "2026-12-06",
+   "vacancies": null,
+   "salary": null,
+   "experience": "Minimum 10 to 12 years of experience",
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://www.facebook.com/61573153352310/posts/city-bank-is-hiring-regional-manager-distribution-digital-banking-seo-savprequir/122211187172771778",
+   "apply_url": "https://bdrecruit.net/job/regional-manager-distribution-digital-banking-city-bank/",
+   "how_to_apply": "Apply online through City Bank's LinkedIn job post.",
+   "summary": "City Bank is hiring a Regional Manager for Distribution in Digital Banking at the SEO-SAVP grade. The role requires managing distribution and digital banking operations anywhere in Bangladesh.",
+   "requirements": [
+    "Graduate / Post Graduate in BBA, Marketing, Finance or Economics",
+    "Minimum 10 to 12 years of experience",
+    "Grade SEO-SAVP"
+   ],
+   "documents": [],
+   "fit": 2,
+   "fit_reason": "The role matches the target bank and digital banking domain, but the required experience of 10-12 years is higher than the candidate's ~6 years.",
+   "source": "facebook.com",
+   "jd_text": "# Daily Job updates - The CV Guy on Facebook: \"City Bank is Hiring Regional Manager, Distribution, Digital Banking (SEO-SAVP) Requirements: • Gradu…\"\n\nCity Bank is Hiring Regional Manager, Distribution, Digital Banking (SEO-SAVP)\n\nRequirements:\n• Graduate / Post Graduate in BBA, Marketing, Finance or Economics\n• Minimum 10 to 12 years of experience\n• Grade SEO-SAVP, anywhere in Bangladesh\n• Apply online through City Bank's LinkedIn job post\n• Application deadline: 6 December 2026\n\n✅ Apply Now: https://bdrecruit.net/job/regional-manager-distribution-digital-banking-city-bank/\n__\n\nBanking career এ নতুন opportunity খুঁজছেন? আপনার relevant experience, analytical skills, compliance knowledge বা customer handling experience CV তে যথাযথভাবে তুলে ধরুন।\n\nBanking role অনুযায়ী Professional CV তৈরি করতে যোগাযোগ করুন The CV Guy এর সঙ্গে: thecvguy.net\nWhatsApp: wa.me/+8801817118571\n\nN.B. The CV Guy is a vacancy promotion platform connecting job seekers and recruiters and is not affiliated with City Bank. This vacancy was collected from public, verified sources. To have it removed, please contact our team and we will take it down.\n\n#CityBank #RegionalManager #DigitalBanking #BankJobs #BankingCareer #JobsInBangladesh #JobCircular2026 #TheCVGuy\n\n[Image: May be an image of text]\n\n- **Author:** [Daily Job updates - The CV Guy](https://www.facebook.com/people/Daily-Job-updates-The-CV-Guy/61573153352310/)\n- **Posted:** 2026-11-29T13:30:04+00:00\n- **Shared link:** <https://www.facebook.com/photo.php?fbid=122211187136771778&set=a.122100397610771778&type=3>\n- **Links:** <https://www.facebook.com/photo.php?fbid=122211187136771778&set=a.122100397610771778&type=3>, <https://bdrecruit.net/job/regional-manager-distribution-digital-banking-city-bank/>, <http://thecvguy.net/>, <http://wa.me/+8801817118571>\n- **Reactions:** 7\n- **Comment count:** 0\n- **Shares:** 0\n- **Privacy:** Public\n",
+   "found_on": "2026-12-03",
+   "ai": true
+  },
   {
    "id": "ecde2abef1ba",
    "category": "Abroad",
