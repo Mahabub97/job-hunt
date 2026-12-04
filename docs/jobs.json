@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-03T03:39+06:00",
+ "updated_at": "2026-12-04T07:10+06:00",
  "last_run": {
-  "at": "2026-12-03T03:39+06:00",
-  "new": 3,
+  "at": "2026-12-04T07:10+06:00",
+  "new": 6,
   "sources": [
    {
     "source": "Bangladesh Bank e-recruitment",
@@ -14,11 +14,11 @@
    },
    {
     "source": "Web search",
-    "status": "29 searches, 168 results"
+    "status": "29 searches, 164 results"
    },
    {
     "source": "Remotive",
-    "status": "16 listings, 0 match your titles and accept Bangladesh"
+    "status": "15 listings, 0 match your titles and accept Bangladesh"
    },
    {
     "source": "Jobicy",
@@ -26,7 +26,11 @@
    },
    {
     "source": "AI",
-    "status": "Checked 103 of 103 results with 20 AI calls (gemini-3.5-flash-lite)"
+    "status": "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a"
+   },
+   {
+    "source": "AI",
+    "status": "Checked 82 of 82 results with 17 AI calls (gemini-3.1-flash-lite, gemini-3.5-flash-lite)"
    },
    {
     "source": "Alerts",
@@ -35,6 +39,216 @@
   ]
  },
  "jobs": [
+  {
+   "id": "2d6cf123c664",
+   "category": "Private",
+   "title": "Senior Product Manager",
+   "organization": "Weguide Talent & Consultancy Service",
+   "location": "Dhaka, Bangladesh",
+   "work_type": null,
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": null,
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://bd.linkedin.com/jobs/view/senior-product-manager-at-weguide-talent-consultancy-service-4496605551",
+   "apply_url": null,
+   "how_to_apply": "Apply directly on LinkedIn.",
+   "summary": "Weguide Talent & Consultancy Service is seeking a Senior Product Manager in Dhaka. The role involves managing product lifecycles and driving strategic product initiatives.",
+   "requirements": [
+    "Professional product management experience",
+    "Strong leadership and communication skills"
+   ],
+   "documents": [
+    "Resume/CV"
+   ],
+   "fit": 5,
+   "fit_reason": "The candidate has 6 years of senior product management experience in Dhaka, matching this exact role.",
+   "source": "bd.linkedin.com",
+   "jd_text": "### Senior Product Manager\n\n[Weguide Talent & Consultancy Service](https://bd.linkedin.com/company/weguide-talent-consultancy-service?trk=public_jobs_sub-nav-cta-optional-url)Dhaka, Dhaka, Bangladesh\n\n## আপনার পরবর্তী জব খুঁজে পেতে যোগদান করুন অথবা সাইন ইন করুন\n\nএই ভূমিকার জন্য **Senior Product Manager** আবেদন করতে যোগদান করুন **Weguide Talent & Consultancy Service**\n\nঅথবা\n\nLinkedIn-এ নতুন? [এখনই যোগ দিন](https://www.linkedin.com/signup/cold-join?source=jobs_registration&session_redirect=https%3A%2F%2Fbd.linkedin.com%2Fjobs%2Fview%2Fsenior-product-manager-at-weguide-talent-consultancy-service-4496605551&trk=public_jobs_apply-link-offsite_contextual-sign-in-modal_join-link)\n\nযোগ দিতে বা সাইন ইন করতে চালিয়ে যান বিকল্পে ক্লিক করার মাধ্যমে, আপনি LinkedIn-এর [ইউজার চুক্তি](https://bd.linkedin.com/legal/user-agreement?trk=linkedin-tc_auth-button_user-agreement), [প্রাইভেসি পলিসি](https://bd.linkedin.com/legal/privacy-policy?trk=linkedin-tc_auth-button_privacy-policy) এবং [কুকি পলিসি](https://bd.linkedin.com/legal/cookie-policy?trk=linkedin-tc_auth-button_cookie-policy)-এ সম্মত হচ্ছেন।\n\n# Senior Product Manager\n\n#### [Weguide Talent & Consultancy Service](https://bd.linkedin.com/company/weguide-talent-consultancy-service?trk=public_jobs_topcard-org-name) Dhaka, Dhaka, Bangladesh ১ দিন আগে ৫৯ আবেদনকারী [দেখে নিন এই পদের জন্য কাকে Weguide Talent & Consultancy Service নিয়োগ দেওয়া হয়েছে](https://www.linkedin.com/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fsearch%2Fresults%2Fpeople%2F%3FfacetCurrentCompany%3D117024902%26title%3D%25E0%25A6%25B8%25E0%25A6%25BF%25E0%25A6%25A8%25E0%25A6%25BF%25E0%25A7%259F%25E0%25A6%25B0%2B%25E0%25A6%25AA%25E0%25A7%258D%25E0%25A6%25B0%25E0%25A6%259C%25E0%25A7%2587%25E0%25A6%2595%25E0%25A7%258D%25E0%25A6%259F%2B%25E0%25A6%25AE%25E0%25A7%258D%25E0%25A6%25AF%25E0%25A6%25BE%25E0%25A6%25A8%25E0%25A7%2587%25E0%25A6%259C%25E0%25A6%25BE%25E0%25A6%25B0&emailAddress=&fromSignIn=&trk=public_jobs_see-who-was-hired_people-search-link_face-pile-cta)\n\n[Weguide Talent & Consultancy Service](https://bd.linkedin.com/company/weguide-talent-consultancy-service?trk=public_jobs_topcard-org-name)Dhaka, Dhaka, Bangladesh\n\nদেখে নিন এই পদের জন্য কাকে Weguide Talent & Consultancy Service নিয়োগ দেওয়া হয়েছে\n\n## আপনার পরবর্তী জব খুঁজে পেতে যোগদান করুন অথবা সাইন ইন করুন\n\nএই ভূমিকার জন্য **Senior Product Manager** আবেদন করতে যোগদান করুন **Weguide Talent & Consultancy Service**\n\nঅথবা\n\nLinkedIn-এ নতুন? [এখনই যোগ দিন](https://www.linkedin.com/signup/cold-join?source=jobs_registration&session_redirect=https%3A%2F%2Fbd.linkedin.com%2Fjobs%2Fview%2Fsenior-product-manager-at-weguide-talent-consultancy-service-4496605551&trk=public_jobs_apply-link-offsite_contextual-sign-in-modal_join-link)\n\nযোগ দিতে বা সাইন ইন করতে চালিয়ে যান বিকল্পে ক্লিক করার মাধ্যমে, আপনি LinkedIn-এর [ইউজার চুক্তি](https://bd.linkedin.com/legal/user-agreement?trk=linkedin-tc_auth-button_user-agreement), [প্রাইভেসি পলিসি](https://bd.linkedin.com/legal/privacy-policy?trk=linkedin-t",
+   "found_on": "2026-12-04",
+   "ai": true
+  },
+  {
+   "id": "f2fe51a82fef",
+   "category": "Government",
+   "title": "Assistant Director and other posts",
+   "organization": "National Security Intelligence (NSI)",
+   "location": "Dhaka, Bangladesh",
+   "work_type": "On-site",
+   "posted": "2026-11-27",
+   "application_start": "2026-12-03",
+   "deadline": "2026-12-23",
+   "vacancies": "746",
+   "salary": "BDT 20,000-105,900 (Grade 9 to Grade 20)",
+   "experience": null,
+   "age_limit": "18-32 years as of 1 November 2026",
+   "max_age_years": 32.0,
+   "age_as_of": "2026-11-01",
+   "fee": "BDT 50, 100 or 200 depending on the post",
+   "url": "https://morejobsbd.com/government-jobs/2233/national-security-intelligence-nsi-job-circular",
+   "apply_url": "https://ndr.teletalk.com.bd",
+   "how_to_apply": "Submit applications online through the official Teletalk recruitment portal.",
+   "summary": "National Security Intelligence (NSI) has published a recruitment circular for 746 vacancies across 17 categories, including Grade 9 positions suitable for graduates. Qualified candidates from all districts can apply online.",
+   "requirements": [
+    "Educational qualifications ranging from JSC, SSC, HSC, to Bachelor's and Master's degrees depending on the post",
+    "Age between 18 to 32 years as of 1 November 2026"
+   ],
+   "documents": [
+    "Scanned photograph",
+    "Signature"
+   ],
+   "fit": 5,
+   "fit_reason": "This government recruitment circular includes 9th grade positions such as Assistant Director open to master's graduates.",
+   "source": "morejobsbd.com",
+   "jd_text": "The **National Security Intelligence (NSI) Job Circular 2026** has been published, announcing a total of 746 vacancies across 17 different job categories under the National Security Intelligence of Bangladesh. According to the recruitment announcement published on 27 November 2026, qualified male and female candidates from all districts of Bangladesh can apply for the available positions, subject to the specific requirements of each post.\n\nThis recruitment offers employment opportunities for candidates with educational qualifications ranging from JSC and SSC to HSC, bachelor's and master's degrees. The available positions include Assistant Director, Field Officer, Field Staff, Office Assistant-cum-Computer Typist, Office Support Staff, Computer Operator, Driver and several other technical and administrative posts.\n\nThe online application process will begin on **3 December 2026 at 8:00 PM** and continue until **23 December 2026 at 8:00 PM**. Candidates must submit their applications through the official Teletalk recruitment portal. The last date for paying the application fee is 26 December 2026 at 8:00 PM.\n\nIn this article, you will find the complete NSI Job Circular 2026 information, including the vacancy distribution, post-wise educational qualifications, salary grades, age requirements, application fees, online application instructions, SMS payment procedure, examination process and required documents.\n\nBefore applying, candidates should review the important recruitment information to understand the available vacancies, eligibility requirements and application schedule.\n\n| Information | Details |\n|---|---|\n| Organization | National Security Intelligence (NSI) |\n| Job Circular | NSI Job Circular 2026 |\n| Job Category | Government Job |\n| Total Categories | 17 |\n| Total Vacancies | 746 |\n| Job Location | Dhaka (Segunbagicha) |\n| Educational Qualification | JSC, SSC, HSC, Bachelor's and Master's Degree, depending on the post |\n| Eligible Districts | All districts of Bangladesh |\n| Age Limit | 18–32 years as of 1 November 2026, subject to applicable exceptions |\n| Salary Scale | Grade 9 to Grade 20 |\n| Salary Range | BDT 20,000–105,900 (basic pay scale) |\n| Application Fee | BDT 50, 100 or 200, depending on the post, plus applicable charges |\n| Circular Publication Date | 27 November 2026 |\n| Application Start Date | 3 December 2026 at 8:00 PM |\n| Application Deadline | 23 December 2026 at 8:00 PM |\n| Last Date for Fee Payment | 26 December 2026 at 8:00 PM |\n| Application Method | Online |\n| Application Website | ndr.teletalk.com.bd |\n| Official Website | nsi.gov.bd |\n| Advertisement Source | Daily Jugantor |\n\nApplicants should carefully follow the application schedule. Missing the online application deadline or failing to pay the required fee within the permitted period may result in an incomplete application.\n\n| Event | Date and Time |\n|---|---|\n| Circular Publication | 27 November 2026 |\n| Online Application Starts | 3 December 2026, 8:00 PM |\n",
+   "found_on": "2026-12-04",
+   "ai": true
+  },
+  {
+   "id": "75bc84b11b39",
+   "category": "Abroad",
+   "title": "Senior Manager, Product Manager - Bank Marketing Adtech",
+   "organization": "Capital One",
+   "location": "McLean, VA / New York, NY / Wilmington, DE, United States",
+   "work_type": "Hybrid",
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": "McLean, VA: $200,700 - $229,100; New York, NY: $219,000 - $249,900; Wilmington, DE: $182,500 - $208,300",
+   "experience": null,
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://www.capitalonecareers.com/job/mclean/senior-manager-product-manager-bank-marketing-adtech/1732/104090363120",
+   "apply_url": "https://www.capitalonecareers.com/job/mclean/senior-manager-product-manager-bank-marketing-adtech/1732/104090363120",
+   "how_to_apply": "Apply online through the Capital One Careers website.",
+   "summary": "This role is responsible for vision-setting, building, monitoring, and enhancing the advertising technology stack to fuel digital marketing growth and efficiency goals. You will support Capital One's Bank Marketing team and lead a team of strategists, product managers, and engineers.",
+   "requirements": [
+    "Proficiency in five key product management foundation areas",
+    "Experience with marketing technology and cross-channel marketing capabilities"
+   ],
+   "documents": [],
+   "fit": 4,
+   "fit_reason": "Matches the candidate's senior product management background and interest in banking/adtech, though it does not provide visa sponsorship at this time.",
+   "source": "capitalonecareers.com",
+   "jd_text": "A possible career journey at Capital One:\n\n01. Coordinator\n02. Senior Coordinator\n03. Principal Coordinator\n04. Associate\n05. Senior Associate\n06. Principal Associate\n07. Manager\n08. Senior Manager\n09. Director\n10. Senior Director\n11. VP\n\nProduct Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, capabilities, talent, and values to succeed as the digital revolution transforms our society and our industry.\n\n**About the Team**  \nIf you have a passion for marketing technology, creating cross channel marketing capabilities, and building solutions used to deliver millions of messages to our customers daily, we want you! This role is responsible for vision-setting, building, monitoring and enhancing our advertising technology (adtech) stack in order to fuel our digital marketing growth and efficiency goals across products. You will be supporting Capital One’s Bank Marketing team in delivering amazing marketing experiences, and leading a team of marketing strategists, product managers, and engineers to scale Bank marketing across digital channels.\n\n**Capital One Product Framework**\n\nIn this role, you’ll be expected to demonstrate proficiency in five key areas which we consider to be the foundation for successful Product management:\n\n**Basic Qualifications:**\n\n**OR**\n\n**Preferred Qualifications:**\n\n**At this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e.g. H1B, F-1 OPT, F-1 STEM OPT, F-1 CPT, J-1, TN, E-3, and O-1, or any other forms of work authorization that require immigration support from an emp**l**oyer).**\n\n**This role is designated as a hybrid position. You are expected to adhere to Capital One's hybrid policy regarding required on-site presence at your designated office location**.\n\nThe minimum and maximum full-time annual salaries for this role are listed below, by location. Please note that this salary information is solely for candidates hired to perform work within one of these locations, and refers to the amount Capital One is willing to pay at the time of this posting. Salaries for part-time roles will be prorated based upon the agreed upon number of hours to be regularly worked.\n\nMcLean, VA: $200,700 - $229,100 for Sr. Mgr, Product ManagementNew York, NY: $219,000 - $249,900 for Sr. Mgr, Product ManagementWilmington, DE: $182,500 - $208,300 for Sr. Mgr, Product Management\n\nCandidates hired to work in other locations will be subject to the pay range associated with that location, and the actual annualized salary amount offered to any candidate at the time of hire will be reflected solely in the candidate’s offer letter.\n\nThis role is also eligible to earn ",
+   "found_on": "2026-12-04",
+   "ai": true
+  },
+  {
+   "id": "0b9b0282839e",
+   "category": "Abroad",
+   "title": "Manager, AI Product Owner",
+   "organization": "L'Oreal",
+   "location": "New York, New York, United States",
+   "work_type": null,
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": null,
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://careers.loreal.com/en/job/new-york/manager-ai-product-owner/3456/47033188288",
+   "apply_url": null,
+   "how_to_apply": "Apply through the L'Oreal careers website.",
+   "summary": "L'Oreal is looking for an AI Product Owner to join their Beauty Tech team in New York. The role involves designing and building AI solutions across diverse markets.",
+   "requirements": [
+    "Experience in product management",
+    "Passion for cutting-edge AI and impactful solutions"
+   ],
+   "documents": [
+    "Resume/CV"
+   ],
+   "fit": 4,
+   "fit_reason": "The candidate has strong product management experience and is open to relevant product owner roles abroad.",
+   "source": "careers.loreal.com",
+   "jd_text": "# Manager, AI Product Owner\n\nNew York, New York, United States\n\n![](https://cdn.radancy.eu/company/3456/v2/img/core/ajd/ajd-tech-data-hero.jpg)\n\n## **Real-world Tech** at scale\n\nWe are a team of 2,200 technology experts designing the software, products, cloud, and AI that power L'Oréal in 150 countries. We build tools that help our internal teams work smarter, while shaping immersive digital experiences for millions of consumers. With Gen-AI unlocking new possibilities, we combine advanced science with cutting-edge technology to deliver beauty that is personalized, inclusive, and responsible.  \nThis is engineering excellence, delivered at global scale\n\n## **Skills** you'll sharpen here\n\n- AI fluency\n- Cloud\n- Tech product development\n- Cybersecurity\n- Integration\n- Data fluency\n\nAs well as these, L'Oréal employees build the transversal soft skills needed to partner across the business.\n\n## **Why build** here?\n\n- ![](https://cdn.radancy.eu/company/3456/v2/img/core/ajd/ajd-cutlture-points-icon-1.webp)\n  \n  ### We build API-first and Cloud-first, using the best stacks from Google, Microsoft, and Meta.\n  \n  You get the budget and data to build things that actually ship - like L'Oréal GPT or our connected beauty devices-and push them live across 150 countries. We move fast, but we don't do it blindly.\n- ![](https://cdn.radancy.eu/company/3456/v2/img/core/ajd/ajd-cutlture-points-icon-2.webp)\n  \n  ### We also expect your career to keep moving.\n  \n  People don’t get stuck in one lane here. With over 1,600 internal moves a year and full access to our Tech & Data University, you are encouraged to switch teams, learn new stacks, and grow. Finally, how you build matters. You will be expected to write code that is accessible to everyone, and design architecture that keeps our servers’ carbon footprint low.\n\n## Manager, AI Product Owner\n\nNew York, New York, United States\n\n**Job Title** Manager, AI Product Owner\n\n**Division:** Beauty Tech, AI Solutions Americas\n\n**Location:** Hudson Yards, NYC\n\n**Reports To:** Director - AI Product and Project Lead\n\nWho We Are:\n\nFor more than a century, L’Oréal has devoted its energy, innovation, and scientific excellence solely to one business: Beauty. Our goal is to offer each and every person around the world the best of beauty in terms of quality, efficacy, safety, sincerity and responsibility to satisfy all beauty needs and desires in their infinite diversity.\n\nAt L'Oréal, our **IT teams design and build solutions to ensure high performance for all our business sectors by imagining new ways of doing things, from designing websites to building algorithms and predicting new trends.** They can be found leading teams towards a more connected and digitalized future in IT retail, e-commerce, CRM, data, AI, cybersecurity, Cloud and E-Marketing. You never stop learning at L'Oréal IT because things change at the speed of light! Come join our dynamic team!\n\nBeauty Tech is at the heart of our mission to create the beauty that moves t",
+   "found_on": "2026-12-04",
+   "ai": true
+  },
+  {
+   "id": "f4181ff7965f",
+   "category": "Abroad",
+   "title": "IT Product Manager",
+   "organization": "Holland America Line",
+   "location": "Seattle, WA, United States",
+   "work_type": null,
+   "posted": "2026-12-03",
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": null,
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://jobs.carnivalcorp.com/job/seattle/it-product-manager/8858/104132823632",
+   "apply_url": null,
+   "how_to_apply": "Apply online via the Carnival Corporation job portal.",
+   "summary": "The Product Manager serves as a strategic product leader for an assigned business domain within the Business Applications portfolio, setting the strategy and direction for technology to drive revenue and reduce costs. They partner with engineering, vendors, and business analysts to deliver adopted solutions.",
+   "requirements": [
+    "Develop a multi-year product strategy for the assigned domain",
+    "Bring a clear point of view on how AI can improve operations",
+    "Own a roadmap of operational problems to be solved"
+   ],
+   "documents": [],
+   "fit": 3,
+   "fit_reason": "It is a relevant Product Manager role abroad, but located in the US without explicit remote or relocation details for Bangladesh.",
+   "source": "jobs.carnivalcorp.com",
+   "jd_text": "**Holland America Line**\n\n# IT Product Manager\n\n**Job ID**14550\n\n**Date posted**12/03/2026\n\n**City**Seattle\n\n**State**WA\n\n**Country**United States\n\n**Job Type**Full Time\n\n## Job Description\n\nHolland America Line has been exploring the world since 1873. Our ships offer innovative features and enriching experiences focused on destination exploration and personalized travel, inviting guests to savor the journey.\n\nThe Product Manager, Business Applications is a strategic product leader for an assigned business domain within the Business Applications portfolio. Based on direct feedback from business and department leadership, they set the strategy and direction for how technology will drive revenue, reduce costs, and/or improve guest experience. They define the objectives and success metrics that prove value in ROI, and communicate that direction to business and IT leadership. Most business needs in the portfolio come down to one question: where can the right digital tools grow revenue, reduce costs, or improve the guest experience? The Product Manager answers it by developing a deep, firsthand understanding of how the operation works today, forming a point of view on which opportunities and problems matter most, and recommending what to solve and how. They then partner with engineering, vendors, Business Analysts, and Scrum Masters to deliver solutions the business adopts and relies on and confirm the results. The Product Manager is accountable for value and viability, measures success by outcomes rather than output, and works problem first rather than feature first. They work across all levels of business leadership, from frontline operators and managers to VPs and SVPs, deeply understanding stakeholders' needs and constraints and bringing a clear recommendation on what gets solved and in what order, partnering with senior leadership to reach the decision.\n\nHere’s a summary of what Holland America Line is looking for. Is this you?\n\n**Responsibilities:**\n\nProduct Strategy & Roadmap\n\n- Develop a multi-year product strategy for the assigned domain: where the operation is losing the most time and money, what that means over the next two to three years, and which best come first and why.\n- Bring a clear point of view on how AI can improve the operation: where it can remove manual effort, speed up decisions, or improve accuracy, and what it would take to adopt it.\n- Bring insights to leadership from operational data, industry practice, and the vendor landscape, rather than waiting for requests.\n- Own a roadmap of the operational problems to be solved and the outcomes expected and bring it to steering committee for ratification.\n- Keep a ranked set of priorities with clear rationale and set backlog priorities that the Business Analyst turns into sprint-ready work.\n\nOperational Discovery\n\n- Build and maintain deep knowledge of the assigned business domain: its processes, people, systems, data, and constraints.\n- Observe operations firsthand, map current-sta",
+   "found_on": "2026-12-04",
+   "ai": true
+  },
+  {
+   "id": "15ae28be4f71",
+   "category": "Abroad",
+   "title": "Associate Global Product Manager, Acute Dispensing",
+   "organization": "Becton Dickinson & Company",
+   "location": "San Diego, California, United States",
+   "work_type": "On-site",
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": "2+ years of experience in product management, business analysis, healthcare technology, or a related discipline",
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://jobs.bd.com/en/job/-/-/159/103992117408",
+   "apply_url": null,
+   "how_to_apply": "Apply through the official Becton Dickinson career portal.",
+   "summary": "Becton Dickinson is seeking an Associate Global Product Manager for Acute Dispensing in San Diego, CA. The role supports product roadmap execution, requirements definition, and go-to-market strategies.",
+   "requirements": [
+    "Bachelor's degree in Business, Marketing, Life Sciences, or a related field",
+    "2+ years of experience in product management, business analysis, healthcare technology, or a related discipline",
+    "Strong analytical, communication, and problem-solving skills",
+    "Ability to work effectively in a cross-functional environment"
+   ],
+   "documents": [
+    "Resume/CV"
+   ],
+   "fit": 3,
+   "fit_reason": "The candidate is over-qualified with 6 years of experience for an associate title, but has the required product management background.",
+   "source": "jobs.bd.com",
+   "jd_text": "![](https://tbcdn.talentbrew.com/company/159/cms/img/banners/marketing_AJD_small_v2.jpg)\n\n# Associate Global Product Manager, Acute Dispensing\n\nIn-Office, San Diego, CA\n\nJob ID\n\nR-558001\n\nCategory\n\nMarketing\n\nLocation\n\nSan Diego, California\n\n## Build a marketing career where strategy, creativity and commercial impact converge\n\nAt BD, Marketing professionals shape how healthcare solutions are understood, adopted and trusted. You'll translate cutting-edge innovation into clear value – working across brands, portfolios and markets to drive growth, strengthen customer engagement and support better patient outcomes.\n\nWhether your background is in digital, product management, business development, communications or commercial marketing, BD offers the scale, resources and autonomy to build ideas that perform – and a career that continues to move forward. By joining one of the largest global medical technology companies, you'll shape solutions that influence healthcare systems worldwide.\n\n## **We are the people who give possibilities purpose**\n\nBD is one of the largest global medical technology companies in the world. Advancing the world of health™ is our Purpose, and it’s no small feat. It takes the imagination and passion of all of us—from design and engineering to the manufacturing and marketing of our billions of MedTech products per year—to look at the impossible and find transformative solutions that turn dreams into possibilities.\n\n# Job Description\n\n**Key Responsibilities**\n\n- Support execution of the product roadmap and strategic priorities.\n- Define and maintain product requirements, user stories, acceptance criteria, and business workflows.\n- Gather and synthesize customer, market, and competitive insights to inform product decisions.\n- Participate in backlog refinement, sprint planning, release planning, and validation activities.\n- Monitor product adoption, performance, and customer feedback to identify enhancement opportunities.\n- Support and lead customer engagement and partnership initiatives including beta and XDEs to maximize customer feedback loop\n- Collaborate across Product Management, Clinical, Quality, Regulatory, Service, Supply Chain and Commercial teams to support successful product delivery\n- Support and execute go to market launch plans including timeline, messaging, success criteria and change management\n\n**Qualifications**\n\nRequired\n\n- Bachelor's degree in Business, Marketing, Life Sciences, or a related field.\n- 2+ years of experience in product management, business analysis, healthcare technology, or a related discipline.\n- Strong analytical, communication, and problem-solving skills.\n- Ability to work effectively in a cross-functional environment.\n\nPreferred\n\n- Experience in Agile development environments.\n- Familiarity with SaaS, cloud-based platforms, or healthcare technology solutions.\n- Knowledge of medication management, pharmacy operations, or clinical workflows.\n- Experience with Azure DevOps, Jira, or similar prod",
+   "found_on": "2026-12-04",
+   "ai": true
+  },
   {
    "id": "c9decde1690f",
    "category": "Private",
@@ -856,43 +1070,6 @@
    "fit_reason": "The candidate's strong product management background and experience working with engineering teams make them a good fit for this AI-focused product role.",
    "source": "Jobicy",
    "jd_text": "Job title: AI Chatbot Product Manager\nCompany: Binance\nWho can apply: APAC\nSalary: not stated\nPosted: 2026-11-23\n\nBinance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, Web3 features, and more. We leverage the power of digital assets and blockchain to build an inclusive financial ecosystem to advance the freedom of money and improve financial access for people around the world.\nResponsibilities\nResponsible for the overall planning, design, delivery and promotion of CS bot management platform(knowledge base, chat flow, ticket center, etc.)\nUse big data and AI to improve the working efficiency of CS operations including corpus training, SOP design, assistant reply and case summary, etc.\nCollaborate closely with cross-functional teams including engineering, UI/UX design, and CS operations team to achieve product objectives.\nReview CS bot KPI and user cases regularly and find valuable insights to guide product improvements.\nRequirements\nBachelor degree or above.\nMust have product design experience in CS bot.\nHave a good communication skills with multiple stakeholders.\nProcess strong data analysis and user insight skills.\nExcellent problem solving and analytical skills.\nWhy Binance\n• Shape the future with the world’s leading blockchain ecosystem\n• Collaborate with world-class talent in a user-centric global organization with a flat structure\n• Tackle unique, fast-paced projects with autonomy in an innovative environment\n• Thrive in a results-driven workplace with opportunities for career growth and continuous learning\n• Competitive salary and company benefits\n• Work-from-home arrangement (the arrangement may vary depending on the work nature of the business team)\nBinance is committed to being an equal opportunity employer. We believe that having a diverse workforce is fundamental to our success.\nBy submitting a job application, you confirm that you have read and agree to our Candidate Privacy Notice.",
-   "found_on": "2026-11-24",
-   "ai": true
-  },
-  {
-   "id": "6bcaacc1807d",
-   "category": "Bank",
-   "title": "Senior Officer / Principal Officer (Investment Banking)",
-   "organization": "EBL Investments Limited",
-   "location": "Dhaka",
-   "work_type": "On-site",
-   "posted": "2026-11-22",
-   "application_start": null,
-   "deadline": "2026-12-03",
-   "vacancies": "2",
-   "salary": null,
-   "experience": "2 to 4 years in issue management, corporate advisory/M&A, equity research or similar",
-   "age_limit": null,
-   "max_age_years": null,
-   "age_as_of": null,
-   "fee": null,
-   "url": "https://bdrecruit.net/job/senior-officer-principal-officer-investment-banking-ebl-investments",
-   "apply_url": null,
-   "how_to_apply": "Interested candidates can apply through the email address on the bdjobs Hot Jobs circular with the position in the subject line using the Apply Now button.",
-   "summary": "EBL Investments is hiring a Senior Officer or Principal Officer for its investment banking division in Dhaka. The role involves building financial models, running M&A mandates, and ensuring regulatory compliance.",
-   "requirements": [
-    "BBA/MBA in Finance/Accounting, or Economics/Data Science/Mathematics",
-    "CA (partly qualified/CC), CFA (Level I/II) or ACCA strongly preferred",
-    "2 to 4 years at a merchant bank, brokerage research desk, NBFI, AMC or CA firm",
-    "Advanced Excel modelling and PowerPoint skills"
-   ],
-   "documents": [
-    "CV"
-   ],
-   "fit": 4,
-   "fit_reason": "The candidate holds an MBA in Finance & Banking and has the relevant academic and corporate background for a senior banking officer role.",
-   "source": "bdrecruit.net",
-   "jd_text": "# Senior Officer / Principal Officer (Investment Banking) | EBL Investments\n\nVerified by bdRecruit · posted 22 Nov 2026\n\nbdRecruit only shares this vacancy. You apply on the employer's own page and no sign-up is needed here.\n\n### Job Description\n\n**Position:** Senior Officer / Principal Officer (Investment Banking)**Company:** EBL Investments Limited**Job Location:** Dhaka**Vacancies:** 2**Experience:** 2 to 4 years in issue management, corporate advisory/M&A, equity research or similar**Education:** BBA/MBA in Finance/Accounting or Economics/Data Science/Mathematics; CA (partly), CFA or ACCA preferred**Deadline:** 3 December 2026\n\n## About the Role\n\nEBL Investments, the merchant banking subsidiary of Eastern Bank, is hiring for Investment Banking.\n\n## Key Responsibilities\n\n- Build 3-statement financial models, DCF valuations and sensitivity analyses\n- Draft information memorandums, prospectuses and valuation reports\n- Run issue management, corporate advisory, M&A and capital raising mandates\n- Ensure BSEC, Bangladesh Bank and DSE/CSE compliance\n\n## Requirements\n\n- BBA/MBA in Finance/Accounting, or Economics/Data Science/Mathematics\n- CA (partly qualified/CC), CFA (Level I/II) or ACCA strongly preferred\n- 2 to 4 years at a merchant bank, brokerage research desk, NBFI, AMC or CA firm\n- Advanced Excel modelling and PowerPoint skills\n\n## About EBL Investments\n\nEBL Investments Limited is a BSEC-registered merchant bank fully owned by Eastern Bank PLC.\n\n## How to Apply\n\nInterested candidates can apply through the Email your CV as the circular says (address on the bdjobs Hot Jobs circular), position in the subject line using the **Apply Now** button. The application deadline is **3 December 2026**. Before you apply, make sure your CV is ATS friendly and tailored to this role.\n\n## Source\n\n**Source:** hotjobs1.bdjobs.com (where we found this vacancy)**Official link:** hotjobs1.bdjobs.com, Email your CV as the circular says (address on the bdjobs Hot Jobs circular), position in the subject line  \nDetails may change; the official circular is final.\n\n**Check your CV's ATS score**\n\nUpload your CV to the bdRecruit ATS Score Checker and get a score out of 100, with each finding quoting the line it is about. You can also score it against a specific job. 23 checks, free with a free account.\n\n**Ready to apply?**Closes 3 Dec 2026. You will leave bdRecruit for the employer's page.",
    "found_on": "2026-11-24",
    "ai": true
   },
