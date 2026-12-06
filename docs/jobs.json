@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-05T13:55+06:00",
+ "updated_at": "2026-12-06T13:41+06:00",
  "last_run": {
-  "at": "2026-12-05T13:55+06:00",
-  "new": 6,
+  "at": "2026-12-06T13:41+06:00",
+  "new": 2,
   "sources": [
    {
     "source": "Bangladesh Bank e-recruitment",
@@ -14,11 +14,11 @@
    },
    {
     "source": "Web search",
-    "status": "29 searches, 162 results"
+    "status": "29 searches, 161 results"
    },
    {
     "source": "Remotive",
-    "status": "16 listings, 0 match your titles and accept Bangladesh"
+    "status": "15 listings, 0 match your titles and accept Bangladesh"
    },
    {
     "source": "Jobicy",
@@ -26,7 +26,7 @@
    },
    {
     "source": "AI",
-    "status": "Checked 60 of 60 results with 11 AI calls (gemini-3.5-flash-lite)"
+    "status": "Checked 54 of 54 results with 11 AI calls (gemini-3.5-flash-lite)"
    },
    {
     "source": "Alerts",
@@ -35,6 +35,72 @@
   ]
  },
  "jobs": [
+  {
+   "id": "d29978628102",
+   "category": "Government",
+   "title": "Assistant Manager Administration",
+   "organization": "Bangladesh Chemical Industries Corporation (BCIC)",
+   "location": "Bangladesh",
+   "work_type": "On-site",
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": null,
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": "223 BDT for general candidates and 56 BDT for backward candidates",
+   "url": "https://www.chakribondhu.com/jobs/assistant-manager-4",
+   "apply_url": "http://bcic.teletalk.com.bd",
+   "how_to_apply": "Apply through the online portal at www.bcic.gov.bd or http://bcic.teletalk.com.bd and pay the fee via SMS within 72 hours.",
+   "summary": "Bangladesh Chemical Industries Corporation (BCIC) is seeking candidates with a bachelor's and master's degree or honors degree for the Assistant Manager position. Applicants must meet minimum GPA requirements across their academic life.",
+   "requirements": [
+    "Graduation and post-graduation or honors degree from a recognized university",
+    "Minimum CGPA 2.75 and GPA 3.50 depending on academic stages",
+    "First division (3.00 or above) in SSC"
+   ],
+   "documents": [],
+   "fit": 4,
+   "fit_reason": "This is a government assistant manager position open to master's degree graduates, matching the user's criteria for public-sector jobs.",
+   "source": "chakribondhu.com",
+   "jd_text": "## 📝 Job Context / Description\n\nকোনো স্বীকৃত বিশ্ববিদ্যালয় হতে যেকোনো বিষয়ে স্নাতকসহ স্নাতকোত্তর বা স্নাতক (সম্মান) বা সমমানে ডিগ্রি থাকতে হবে। শিক্ষা জীবনের কোনো পর্যায়ে সিজিপিএ ২.৭৫ এবং জিপিএ ৩.৫০ এর নিম্নে গ্রহণযোগ্য হবে না। এছাড়া এসএসসির ক্ষেত্রে প্রথম বিভাগ (৩.০০ বা তদূর্ধ্ব) এবং অনুষঙ্গী জিপিএ মানদণ্ড প্রযোজ্য।\n\n## 📩 How to Apply\n\nঅনলাইন পোর্টালের মাধ্যমে (www.bcic.gov.bd অথবা [http://bcic.teletalk.com.bd](http://bcic.teletalk.com.bd)) আবেদন করতে হবে। সাধারণ প্রার্থীদের জন্য টেলিটক সার্ভিস চার্জসহ ২২৩ টাকা এবং অনগ্রসর প্রার্থীদের জন্য ৫৬ টাকা আবেদন ফি এসএমএস-এর মাধ্যমে পরবর্তী ৭২ ঘণ্টার মধ্যে জমা দিতে হবে।\n\n## ✨ Job Quick Overview\n\n## 📄 Job Circular\n\nসম্পূর্ণ নিয়োগ বিজ্ঞপ্তি এখানে দেখে নিতে পারবেন।\n\n[View Full PDF ↗](https://www.chakribondhu.com/uploads/job-circulars/2026/10/bangladesh-chemical-industries-corporation-870-20261014043748-k8w2lw.pdf)\n\n[PDF খুলুন](https://www.chakribondhu.com/uploads/job-circulars/2026/10/bangladesh-chemical-industries-corporation-870-20261014043748-k8w2lw.pdf)",
+   "found_on": "2026-12-06",
+   "ai": true
+  },
+  {
+   "id": "29ea293522de",
+   "category": "Bank",
+   "title": "Investment Officers (EO-FAVP)",
+   "organization": "Shahjalal Islami Bank PLC",
+   "location": "Bangladesh",
+   "work_type": "On-site",
+   "posted": "2026-12-03",
+   "application_start": null,
+   "deadline": "2026-12-09",
+   "vacancies": null,
+   "salary": null,
+   "experience": null,
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://www.facebook.com/hawlader.mdettehad/posts/job-vacancy-for-experienced-bankers-investment-officers-eo-favp-shahjalal-islami/2878823473543286",
+   "apply_url": "https://hotjobs1.bdjobs.com/shahjalal-islami-bank-plc-/shahjalalbank74.html",
+   "how_to_apply": "Apply online through the provided Bdjobs link.",
+   "summary": "Shahjalal Islami Bank PLC is hiring experienced bankers for Investment Officers (EO-FAVP) positions. Interested candidates must apply before the December 9, 2026 deadline.",
+   "requirements": [
+    "Experience as a banker"
+   ],
+   "documents": [],
+   "fit": 3,
+   "fit_reason": "It is an officer-level private bank job in Bangladesh suitable for someone with banking and corporate experience, though not specifically a product or digital banking role.",
+   "source": "facebook.com",
+   "jd_text": "# Md. Ettehadul Bari on Facebook: \"Job Vacancy for Experienced Bankers. Investment Officers (EO-FAVP), Shahjalal Islami Bank PLC. Deadl…\"\n\nJob Vacancy for Experienced Bankers.\n\nInvestment Officers (EO-FAVP), Shahjalal Islami Bank PLC.\n\nDeadline: 9th December, 2026.\n\nApply: https://hotjobs1.bdjobs.com/shahjalal-islami-bank-plc-/shahjalalbank74.html Govt. & Pvt. Bank Job Preparation & Update\n\n[Image: May be an image of text]\n\n- **Author:** [Md. Ettehadul Bari](https://www.facebook.com/hawlader.mdettehad)\n- **Posted:** 2026-12-03T15:33:39+00:00\n- **Shared link:** <https://www.facebook.com/photo.php?fbid=2878823396876627&set=a.116065576485770&type=3>\n- **Links:** <https://www.facebook.com/photo.php?fbid=2878823396876627&set=a.116065576485770&type=3>, <https://hotjobs1.bdjobs.com/shahjalal-islami-bank-plc-/shahjalalbank74.html>\n- **Reactions:** 63\n- **Comment count:** 0\n- **Shares:** 5\n- **Privacy:** Public\n",
+   "found_on": "2026-12-06",
+   "ai": true
+  },
   {
    "id": "8b1e45ebade4",
    "category": "Private",
