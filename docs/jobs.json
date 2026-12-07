@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-06T13:41+06:00",
+ "updated_at": "2026-12-07T14:24+06:00",
  "last_run": {
-  "at": "2026-12-06T13:41+06:00",
-  "new": 2,
+  "at": "2026-12-07T14:24+06:00",
+  "new": 4,
   "sources": [
    {
     "source": "Bangladesh Bank e-recruitment",
@@ -14,11 +14,11 @@
    },
    {
     "source": "Web search",
-    "status": "29 searches, 161 results"
+    "status": "29 searches, 162 results"
    },
    {
     "source": "Remotive",
-    "status": "15 listings, 0 match your titles and accept Bangladesh"
+    "status": "14 listings, 0 match your titles and accept Bangladesh"
    },
    {
     "source": "Jobicy",
@@ -26,7 +26,7 @@
    },
    {
     "source": "AI",
-    "status": "Checked 54 of 54 results with 11 AI calls (gemini-3.5-flash-lite)"
+    "status": "Checked 69 of 69 results with 14 AI calls (gemini-3.5-flash-lite)"
    },
    {
     "source": "Alerts",
@@ -35,6 +35,139 @@
   ]
  },
  "jobs": [
+  {
+   "id": "4370a89ac97e",
+   "category": "Private",
+   "title": "Product Development Manager, Mukto Pay",
+   "organization": "banglalink",
+   "location": "Dhaka",
+   "work_type": null,
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": null,
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://www.qarera.com/job/2748806",
+   "apply_url": null,
+   "how_to_apply": null,
+   "summary": "The Product Development Manager supports the Product Owner across the commercial product lifecycle and owns delegated features or customer journeys for Mukto Pay under the Senior Product Manager's supervision. They manage the product backlog in Jira, draft commercial screens, map customer journeys, and run competitive teardowns.",
+   "requirements": [
+    "Bachelor’s degree in business, finance, economics"
+   ],
+   "documents": [],
+   "fit": 5,
+   "fit_reason": "This is a Product Development Manager role in Dhaka, Bangladesh at a digital financial services subsidiary of Banglalink, perfectly matching the candidate's background in product and finance.",
+   "source": "qarera.com",
+   "jd_text": "Job matched to your search\n\n# Product Development Manager, Mukto Pay\n\nbanglalink· Dhaka\n\nFree · Join **5,000+** job seekers using Qarera\n\n## How well do you match this role?\n\nTap the skills you already have — then see your real match score, what’s missing, and your resume fixed for **this** job.\n\n## Job description\n\nCompany Introduction\n\nAs part of the global VEON Group, we are expanding into the digital financial services market to serve a broader customer base and strengthen our role in Bangladesh’s digital ecosystem. To advance this initiative, we have obtained a Payment Service Provider (PSP) license via our newly established subsidiary called - NEO PSP Limited, a next-generation payment solutions company.\n\nOperating as a wholly owned subsidiary of Banglalink, one of the country’s leading digital operators, NEO PSP is built on the vision of enabling a cashless and connected future. The company empowers businesses to accept and process payments seamlessly through a secure, efficient, and scalable payment gateway, supporting the growth of digital commerce across Bangladesh.\n\nLeveraging Banglalink’s trusted digital ecosystem and technological expertise, NEO PSP aims to simplify financial transactions for enterprises of all sizes — from startups to large corporations. Our platform would support diverse payment methods, ensuring speed, reliability, and transparency in every transaction.\n\nAt NEO PSP, we are committed to enabling digital financial (FINTECH) inclusion and accelerating Bangladesh’s journey toward a smarter digital economy. With innovation, compliance, security, and customer trust at our core, we strive to become the preferred payment solutions partner for businesses nationwide.\n\n**Job Description**\n\n- Support the Product Owner across the commercial product lifecycle, and own delegated features or customer journeys end to end under the Senior Product Manager’s supervision.\n- Draft Commercial Screens for new ideas — problem, incumbent, wedge, size, first-cut economics — to a standard the Senior Product Manager can challenge and take forward.\n- Write user stories and acceptance criteria to the standard set in the Product Owners’ Playbook, including the commercial criteria: fee, commission and metric instrumentation.\n- Maintain the product backlog in Jira — keep it ranked, groomed and meeting the Definition of Ready before sprint planning.\n- Run competitive teardowns: test competitor products on live accounts, record tariffs, fees, limits and journeys, and keep the teardown current and dated.\n- Map customer journeys with Product Design and mark the money on them — every fee event, drop-off risk, KYC or limit friction point, and support contact the journey will generate.\n- Support the Commercial Model: gather the inputs, source every number, and keep the assumption sheet current with Finance.\n- Instrument and monitor the OKR metrics, and produce the activation funnel, CAC-by-channel and contribution views the Product Owner works from.\n- Co",
+   "found_on": "2026-12-07",
+   "ai": true
+  },
+  {
+   "id": "75a841b1e6f2",
+   "category": "Abroad",
+   "title": "Senior Product Manager - Retention & Monetization",
+   "organization": "trivago",
+   "location": "Düsseldorf, Germany",
+   "work_type": null,
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": null,
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://jaabz.com/jobs/276802-product-manager-monetization-retention",
+   "apply_url": null,
+   "how_to_apply": "Apply directly via the platform with your professional profile.",
+   "summary": "Own product strategy, vision, and multi-quarter roadmap for retention and monetization across core user journeys. Build business cases, lead structured discovery, and run end-to-end experimentation to drive measurable commercial outcomes.",
+   "requirements": [
+    "Experience in product strategy and roadmap execution",
+    "Strong background in experimentation and monetization",
+    "Ability to lead cross-functional teams"
+   ],
+   "documents": [],
+   "fit": 5,
+   "fit_reason": "Senior Product Manager role in travel-tech/hospitality (trivago) in Germany, highly aligned with the candidate's 6 years of experience in travel-tech.",
+   "source": "jaabz.com",
+   "jd_text": "Jobgether\n\nGermany\n\n### [Senior Product Manager – Taxes and Duties](https://jaabz.com/jobs/318968-senior-product-manager-taxes-and-duties)\n\n- AI\n- Gdpr\n- Saas\n- Ai Tools\n\nOwn product strategy, vision, and multi-quarter roadmap for retention & monetization across core user journeys. Build business cases, lead structured discovery, and run end-to-end experimentation to drive measurable commercial outcomes. Lead cross-functional teams and partner with Analytics, Data Science, UX, Research, Engineering, Finance, Marketing/CRM, Supply, and Legal while mentoring product talent.\n\nLooking to advance your **Product Management** career with relocation support? Explore [Product Management Jobs with Relocation Packages](https://jaabz.com/jobs/product-management/relocation) that include comprehensive packages to help you move and settle in your new role.\n\nDiscover our full range of [relocation jobs](https://jaabz.com/jobs/relocation) with comprehensive support packages to help you relocate and settle in your new location.\n\nThis role is in Germany with both visa sponsorship and relocation support. Browse all [Visa Sponsorship Jobs in Germany](https://jaabz.com/jobs/in/germany/visasponsorship) and [Relocation Jobs in Germany](https://jaabz.com/jobs/in/germany/relocation).\n\nWhen travelers are searching for a hotel, we want the obvious choice to be trivago! By comparing prices from major booking sites, we're making it easy for people to find hotels they want at a price they'll love. In the lively city of Düsseldorf, we seize opportunities to learn everyday, innovate, and make an enduring mark on the travel industry. A career at trivago is a journey designed for people who crave continuous development and want to thrive in a high-performing team. Here you will find those who aren't afraid of change but rather embrace it, turning every challenge into a pathway for growth. Join trivago, work with a great team, and grow with us!\n\nThis is a short excerpt. All rights to the full description belong to its original publisher.\n\nExplore other opportunities that match your interests\n\nPortugal\n\nSwitzerland\n\nLatest guides related to this job: Visas, Work Permits & Legal Insights, Relocation Guides.\n\nBecause global mobility within the tech industry is becoming more limited, the smartest way to advance your career is to study whi...\n\nThere are three requirements that you have to meet to be able to get a UK Skilled Worker visa for a tech job. The first one is tha...\n\nThe Netherlands Highly Skilled Migrant visa offers software developers the opportunity to relocate to the Netherlands to work. You...\n\nTo get an EU Blue Card for an IT job in Germany, you must have an offer for a job that falls under the EU Blue Card permit require...\n\n**We are not a company and we do not hire.** Jaabz is a job board—we collect, review, and display job listings from other employers.\n\nPlease do not send us your resume or ask us about job openings. We cannot help with hiring or applications.\n\nIf you h",
+   "found_on": "2026-12-07",
+   "ai": true
+  },
+  {
+   "id": "4226e0fed503",
+   "category": "Abroad",
+   "title": "Product Manager – Digital Customer Experience & Growth",
+   "organization": "launchhire",
+   "location": "Tokyo, Japan",
+   "work_type": null,
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": "02",
+   "salary": null,
+   "experience": "3+ years in digital product/project management",
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://jaabz.com/jobs/315067-administrator",
+   "apply_url": null,
+   "how_to_apply": "Apply through the official job board link with your resume and details.",
+   "summary": "The candidate will drive user engagement, cross-service synergy, and product-led growth across a major Japanese consumer technology conglomerate's digital services. Responsibilities include owning product KPIs, running data-driven growth experiments, and guiding cross-functional engineering teams.",
+   "requirements": [
+    "3+ years in digital product/project management",
+    "Solid grasp of web standards and UX",
+    "Bilingual Japanese (fluent) and English (intermediate)",
+    "Preference for Agile/Lean and SEO/LPO experience"
+   ],
+   "documents": [],
+   "fit": 3,
+   "fit_reason": "Matches the candidate's product management experience and abroad target, though it requires Japanese and English bilingual skills.",
+   "source": "jaabz.com",
+   "jd_text": "Smartnews\n\nJapan\n\n### [Product Manager – Ads Marketplace (Tokyo)](https://jaabz.com/jobs/319844-product-manager-ads)\n\n- Data Analysis\n- Excel\n- Google Analytics\n- Machine Learning\n\nAnalytical, entrepreneurial Product Manager to drive user engagement and product-led growth across a major Japanese consumer technology conglomerate's digital services. Own product KPIs, run data-driven growth experiments, conceptualize new web/mobile features, and guide cross-functional engineering teams from discovery to launch. 3+ years in digital product/project management, solid grasp of web standards and UX, bilingual Japanese (fluent) and English (intermediate), with a preference for Agile/Lean and SEO/LPO experience.\n\nLooking to advance your **Product Management** career with relocation support? Explore [Product Management Jobs with Relocation Packages](https://jaabz.com/jobs/product-management/relocation) that include comprehensive packages to help you move and settle in your new role.\n\nDiscover our full range of [relocation jobs](https://jaabz.com/jobs/relocation) with comprehensive support packages to help you relocate and settle in your new location.\n\nThis role is in Japan with both visa sponsorship and relocation support. Browse all [Visa Sponsorship Jobs in Japan](https://jaabz.com/jobs/in/japan/visasponsorship) and [Relocation Jobs in Japan](https://jaabz.com/jobs/in/japan/relocation).\n\nWe are partnering confidentially with a major Japanese consumer technology conglomerate to recruit 02 Product Managers for its digital customer experience and growth division in Tokyo, Japan.\n\nOperating across a broad portfolio of consumer digital services — including e-commerce, digital payments, fintech, telecommunications, and online media — our client is looking for analytical, entrepreneurial Product Managers to drive user engagement, cross-service synergy, and product-led growth.\n\nThis is a short excerpt. All rights to the full description belong to its original publisher.\n\nExplore other opportunities that match your interests\n\nLyvra\n\nLatest guides related to this job: Visas, Work Permits & Legal Insights, Relocation Guides.\n\nIf you are researching positions within the tech industry abroad, knowing what is in a prospective company’s relocation package ca...\n\nWorking for companies in Germany that are known for employing individuals internationally can significantly streamline the search...\n\nBecause global mobility within the tech industry is becoming more limited, the smartest way to advance your career is to study whi...\n\nThere are three requirements that you have to meet to be able to get a UK Skilled Worker visa for a tech job. The first one is tha...\n\n**We are not a company and we do not hire.** Jaabz is a job board—we collect, review, and display job listings from other employers.\n\nPlease do not send us your resume or ask us about job openings. We cannot help with hiring or applications.\n\nIf you have a question about our platform, a bug report, or a suggestion, ",
+   "found_on": "2026-12-07",
+   "ai": true
+  },
+  {
+   "id": "3dd0670b878a",
+   "category": "Abroad",
+   "title": "Manager, Product",
+   "organization": "Olayan",
+   "location": "Riyadh, Saudi Arabia",
+   "work_type": null,
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": "$55k - $85k/yr",
+   "experience": "3 to 5 years of experience in Product Management",
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://zerotaxjobs.com/jobs/manager-product-a3buwfnf",
+   "apply_url": null,
+   "how_to_apply": "Apply through the job posting website.",
+   "summary": "This is a product management role located in Riyadh. The position requires experience in product management.",
+   "requirements": [
+    "3 to 5 years of experience in Product Management"
+   ],
+   "documents": [],
+   "fit": 3,
+   "fit_reason": "It is a Product Manager role in Saudi Arabia matching the target location and seniority, though details on visa sponsorship are not explicitly stated.",
+   "source": "zerotaxjobs.com",
+   "jd_text": "Apply now for a Manager, Product job in Riyadh. Estimate: $55k - $85k/yr* 3 to 5 years of experience in Product Management. Location and",
+   "found_on": "2026-12-07",
+   "ai": true
+  },
   {
    "id": "d29978628102",
    "category": "Government",
@@ -582,40 +715,6 @@
    "fit_reason": "It is a senior officer banking role in Bangladesh which matches the candidate's interest in bank officer positions.",
    "source": "facebook.com",
    "jd_text": "# Banking News on Facebook: \"#job opportunity #Senior officer #one Bank\"\n\n#job opportunity\n#Senior officer\n#one Bank\n\n- **Author:** Banking News\n- **Group:** [Banking information group of Bangladesh](https://www.facebook.com/groups/365768087638588/)\n- **Posted:** 2026-11-29T17:53:33+00:00\n- **Shared link:** [Team Leader (Outbound Sales Team), Senior Officer-Principal Officer, Contact Center : ONE Bank PLC || Bdjobs.com](https://bdjobs.com/h/details/1560136?ln=1)\n- **Links:** <https://bdjobs.com/h/details/1560136?ln=1>\n- **Reactions:** 0\n- **Comment count:** 0\n- **Shares:** 0\n- **Privacy:** Public group\n",
-   "found_on": "2026-12-03",
-   "ai": true
-  },
-  {
-   "id": "d47c34deef0b",
-   "category": "Bank",
-   "title": "Regional Manager, Distribution, Digital Banking (SEO-SAVP)",
-   "organization": "City Bank",
-   "location": "Bangladesh",
-   "work_type": null,
-   "posted": "2026-11-29",
-   "application_start": null,
-   "deadline": "2026-12-06",
-   "vacancies": null,
-   "salary": null,
-   "experience": "Minimum 10 to 12 years of experience",
-   "age_limit": null,
-   "max_age_years": null,
-   "age_as_of": null,
-   "fee": null,
-   "url": "https://www.facebook.com/61573153352310/posts/city-bank-is-hiring-regional-manager-distribution-digital-banking-seo-savprequir/122211187172771778",
-   "apply_url": "https://bdrecruit.net/job/regional-manager-distribution-digital-banking-city-bank/",
-   "how_to_apply": "Apply online through City Bank's LinkedIn job post.",
-   "summary": "City Bank is hiring a Regional Manager for Distribution in Digital Banking at the SEO-SAVP grade. The role requires managing distribution and digital banking operations anywhere in Bangladesh.",
-   "requirements": [
-    "Graduate / Post Graduate in BBA, Marketing, Finance or Economics",
-    "Minimum 10 to 12 years of experience",
-    "Grade SEO-SAVP"
-   ],
-   "documents": [],
-   "fit": 2,
-   "fit_reason": "The role matches the target bank and digital banking domain, but the required experience of 10-12 years is higher than the candidate's ~6 years.",
-   "source": "facebook.com",
-   "jd_text": "# Daily Job updates - The CV Guy on Facebook: \"City Bank is Hiring Regional Manager, Distribution, Digital Banking (SEO-SAVP) Requirements: • Gradu…\"\n\nCity Bank is Hiring Regional Manager, Distribution, Digital Banking (SEO-SAVP)\n\nRequirements:\n• Graduate / Post Graduate in BBA, Marketing, Finance or Economics\n• Minimum 10 to 12 years of experience\n• Grade SEO-SAVP, anywhere in Bangladesh\n• Apply online through City Bank's LinkedIn job post\n• Application deadline: 6 December 2026\n\n✅ Apply Now: https://bdrecruit.net/job/regional-manager-distribution-digital-banking-city-bank/\n__\n\nBanking career এ নতুন opportunity খুঁজছেন? আপনার relevant experience, analytical skills, compliance knowledge বা customer handling experience CV তে যথাযথভাবে তুলে ধরুন।\n\nBanking role অনুযায়ী Professional CV তৈরি করতে যোগাযোগ করুন The CV Guy এর সঙ্গে: thecvguy.net\nWhatsApp: wa.me/+8801817118571\n\nN.B. The CV Guy is a vacancy promotion platform connecting job seekers and recruiters and is not affiliated with City Bank. This vacancy was collected from public, verified sources. To have it removed, please contact our team and we will take it down.\n\n#CityBank #RegionalManager #DigitalBanking #BankJobs #BankingCareer #JobsInBangladesh #JobCircular2026 #TheCVGuy\n\n[Image: May be an image of text]\n\n- **Author:** [Daily Job updates - The CV Guy](https://www.facebook.com/people/Daily-Job-updates-The-CV-Guy/61573153352310/)\n- **Posted:** 2026-11-29T13:30:04+00:00\n- **Shared link:** <https://www.facebook.com/photo.php?fbid=122211187136771778&set=a.122100397610771778&type=3>\n- **Links:** <https://www.facebook.com/photo.php?fbid=122211187136771778&set=a.122100397610771778&type=3>, <https://bdrecruit.net/job/regional-manager-distribution-digital-banking-city-bank/>, <http://thecvguy.net/>, <http://wa.me/+8801817118571>\n- **Reactions:** 7\n- **Comment count:** 0\n- **Shares:** 0\n- **Privacy:** Public\n",
    "found_on": "2026-12-03",
    "ai": true
   },
