@@ -1,20 +1,24 @@
 {
- "updated_at": "2026-12-08T16:58+06:00",
+ "updated_at": "2026-12-09T17:34+06:00",
  "last_run": {
-  "at": "2026-12-08T16:58+06:00",
-  "new": 10,
+  "at": "2026-12-09T17:34+06:00",
+  "new": 5,
   "sources": [
    {
     "source": "Bangladesh Bank e-recruitment",
-    "status": "Couldn’t open the page (URLError)"
+    "status": "Read the page (0 links)"
+   },
+   {
+    "source": "Bangladesh Bank e-recruitment",
+    "status": "0 new matching notices"
    },
    {
     "source": "Web search",
-    "status": "29 searches, 162 results"
+    "status": "29 searches, 156 results"
    },
    {
     "source": "Remotive",
-    "status": "15 listings, 0 match your titles and accept Bangladesh"
+    "status": "13 listings, 0 match your titles and accept Bangladesh"
    },
    {
     "source": "Jobicy",
@@ -26,11 +30,7 @@
    },
    {
     "source": "AI",
-    "status": "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a"
-   },
-   {
-    "source": "AI",
-    "status": "Checked 76 of 76 results with 18 AI calls (gemini-3.1-flash-lite, gemini-3.5-flash-lite)"
+    "status": "Checked 77 of 77 results with 17 AI calls (gemini-3.1-flash-lite, gemini-3.5-flash-lite)"
    },
    {
     "source": "Alerts",
@@ -39,6 +39,180 @@
   ]
  },
  "jobs": [
+  {
+   "id": "7c4d0e115ee0",
+   "category": "Abroad",
+   "title": "Senior Product Manager Decision Intelligence & Experimentation",
+   "organization": "trivago",
+   "location": "Düsseldorf, Germany",
+   "work_type": null,
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": "5+ years of product management experience with 2+ years owning A/B testing, experimentation platforms, or analytics infrastructure in consumer-facing digital products",
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://jaabz.com/jobs/318287-product-manager-decision-intelligence-experimentation",
+   "apply_url": null,
+   "how_to_apply": "Visit the job link on Jaabz to find the original employer posting and apply.",
+   "summary": "Own trivago's A/B testing infrastructure and analytics intelligence layer embedded in Hotel Search, driving the platform roadmap from experimentation to AI-assisted insight generation. Lead adoption across the organization and partner with Data Engineering and Data Science.",
+   "requirements": [
+    "5+ years of product management experience",
+    "2+ years owning A/B testing, experimentation platforms, or analytics infrastructure in consumer-facing digital products"
+   ],
+   "documents": [],
+   "fit": 5,
+   "fit_reason": "This is a Senior Product Manager role in travel-tech (trivago) in Germany that explicitly offers visa sponsorship and relocation support, matching the candidate's exact background.",
+   "source": "jaabz.com",
+   "jd_text": "Develocity\n\nGlobal\n\n### [Senior Product Manager](https://jaabz.com/jobs/320447-senior-product-manager)\n\n- Python\n- AI\n- Maven\n- Gradle\n\nOwn trivago's A/B testing infrastructure and analytics intelligence layer embedded in Hotel Search, driving the platform roadmap from experimentation to AI-assisted insight generation. Lead adoption across the organization, partner with Data Engineering and Data Science to build a governed, trustworthy data foundation, and drive the analytics AI transformation agenda. Requires 5+ years of product management experience with 2+ years owning A/B testing, experimentation platforms, or analytics infrastructure in consumer-facing digital products.\n\nLooking to advance your **Product Management** career with relocation support? Explore [Product Management Jobs with Relocation Packages](https://jaabz.com/jobs/product-management/relocation) that include comprehensive packages to help you move and settle in your new role.\n\nDiscover our full range of [relocation jobs](https://jaabz.com/jobs/relocation) with comprehensive support packages to help you relocate and settle in your new location.\n\nThis role is in Germany with both visa sponsorship and relocation support. Browse all [Visa Sponsorship Jobs in Germany](https://jaabz.com/jobs/in/germany/visasponsorship) and [Relocation Jobs in Germany](https://jaabz.com/jobs/in/germany/relocation).\n\nWhen travelers are searching for a hotel, we want the obvious choice to be trivago! By comparing prices from major booking sites, we're making it easy for people to find hotels they want at a price they'll love. In the lively city of Düsseldorf, we seize opportunities to learn everyday, innovate, and make an enduring mark on the travel industry. A career at trivago is a journey designed for people who crave continuous development and want to thrive in a high-performing team. Here you will find those who aren't afraid of change but rather embrace it, turning every challenge into a pathway for growth. Join trivago, work with a great team, and grow with us!\n\nJoin us in making a difference:\n\nThis is a short excerpt. All rights to the full description belong to its original publisher.\n\nExplore other opportunities that match your interests\n\nAgoda\n\nThailand\n\nPhilippines\n\nLatest guides related to this job: Visas, Work Permits & Legal Insights, Relocation Guides.\n\nWorking for companies in Germany that are known for employing individuals internationally can significantly streamline the search...\n\nBecause global mobility within the tech industry is becoming more limited, the smartest way to advance your career is to study whi...\n\nThere are three requirements that you have to meet to be able to get a UK Skilled Worker visa for a tech job. The first one is tha...\n\nThe Netherlands Highly Skilled Migrant visa offers software developers the opportunity to relocate to the Netherlands to work. You...\n\n**We are not a company and we do not hire.** Jaabz is a job board—we collect, review, and display job listi",
+   "found_on": "2026-12-09",
+   "ai": true
+  },
+  {
+   "id": "4d90b9408b10",
+   "category": "Remote",
+   "title": "Product Manager, Business Banking and Lending",
+   "organization": "Grasshopper Bank",
+   "location": "Remote",
+   "work_type": "Remote",
+   "posted": "2026-12-04",
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": null,
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://jobgether.com/offer/6b12506ef8f48c0a9993fd45-product-manager-business-banking-and-lending",
+   "apply_url": "https://grasshopper.pinpointhq.com/en/postings/f54d39f7-12e5-4d92-9600-509e5adc8f5c?utm_source=Jobgether&utm_content=6b12506ef8f48c0a9993fd45-product-manager-business-banking-and-lending&utm_campaign=search&utm_medium=website",
+   "how_to_apply": "Click the apply button on the page to submit your application through their portal.",
+   "summary": "This role involves managing the product roadmap for business banking and lending products. It is a remote position suitable for an experienced product manager.",
+   "requirements": [
+    "Experience in product management",
+    "Knowledge of business banking and lending"
+   ],
+   "documents": [],
+   "fit": 4,
+   "fit_reason": "The role matches the candidate's experience in product management and interest in banking/lending, and it is a remote position.",
+   "source": "jobgether.com",
+   "jd_text": "[![Jobgether logo](/astro/images/1200x630.webp) ![Jobgether logo](/astro/images/small-jobgether-logo.svg)](/ \"Return to home page\")\n\n[For Talent](/)\n\nFind your next role\n\n[Job Matches Roles scored against your real experience](/ai-job-matching) [Auto Apply Submit tailored applications in one click](/auto-apply) [Contact Hiring Managers Reach the people who actually decide](/contact-hiring-manager)\n\nStrengthen your profile\n\n[CV Review Score your CV and beat the ATS](/ai-cv-review) [LinkedIn Optimizer Get found in recruiter search](/ai-linkedin-optimizer) [Hidden Job Market Companies hiring before roles go public](/hidden-job-market)\n\nKnow where you stand\n\n[Career Diagnosis Your market position and next move, free](/career-assessment) [AI Market Assessment Your market value and best-fit roles](/ai-market-assessment)\n\nUnlock full experience\n\n[Start Premium Get the full Jobgether toolkit.](/talent/subscription)\n\nStart free\n\nStart Free Try core features at no cost.\n\n[Job Search](/remote-jobs)\n\n[Companies](/search-companies)\n\nResources\n\n[Blog Guides and career advice](/blog) [Remote Job Market Index Quarterly data on remote hiring](/remote-job-market) [Remote Jobs World Map Monthly map of remote jobs by country](/remote-jobs-map) [Top 100 Remote Employers The top employers hiring for remote work](/top-100-remote-employers)\n\n[About Us](/about-us)\n\nFor Talent\n\n[Job Search](/remote-jobs) [Companies](/search-companies) Resources [About Us](/about-us)\n\nBack to menu\n\nFind your next role\n\n[Job Matches Roles scored against your real experience](/ai-job-matching) [Auto Apply Premium feature Submit tailored applications in one click](/auto-apply) [Contact Hiring Managers Premium feature Reach the people who actually decide](/contact-hiring-manager)\n\nStrengthen your profile\n\n[CV Review Score your CV and beat the ATS](/ai-cv-review) [LinkedIn Optimizer Premium feature Get found in recruiter search](/ai-linkedin-optimizer) [Hidden Job Market Premium feature Companies hiring before roles go public](/hidden-job-market)\n\nKnow where you stand\n\n[Career Diagnosis Your market position and next move, free](/career-assessment) [AI Market Assessment Your market value and best-fit roles](/ai-market-assessment)\n\nStart Premium Get the full Jobgether toolkit. Start Free Try core features at no cost.\n\nBack to menu\n\n[Blog Guides and career advice](/blog) [Remote Job Market Index Quarterly data on remote hiring](/remote-job-market) [Remote Jobs World Map Monthly map of remote jobs by country](/remote-jobs-map) [Top 100 Remote Employers The top employers hiring for remote work](/top-100-remote-employers)\n\n![Logo for Grasshopper Bank](https://cdn-s3.jobgether.com/grasshopperbank/profile.webp)\n\n# Product Manager, Business Banking and Lending\n\n• 5 days ago\n\n[Grasshopper Bank](/remote-jobs/company-grasshopperbank)\n\n—%\n\nYour match scoreSign in to unlock\n\n[Complete profile to see match](/talent/profile)\n\n—%\n\nYour match score Review match analysis Not a fit for this role\n\n[APPLY](https://g",
+   "found_on": "2026-12-09",
+   "ai": true
+  },
+  {
+   "id": "fc582891c4b0",
+   "category": "Abroad",
+   "title": "Senior Product Manager, Transportation & Logistics",
+   "organization": "Avathon",
+   "location": "Pleasanton, CA",
+   "work_type": "On-site",
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": null,
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://www.ziprecruiter.com/c/avathon-capital/Job/Senior-Product-Manager,-Transportation-&-Logistics/-in-Pleasanton,CA?jid=79fbc62ab97de0a9",
+   "apply_url": null,
+   "how_to_apply": "Apply through the ZipRecruiter job posting page.",
+   "summary": "Avathon is hiring a Senior Product Manager to own Logistics, Transportation and Global Trade Management on their platform. The role focuses on product engineering and turning the platform into a product with a clear roadmap.",
+   "requirements": [
+    "Proficiency in product development methodologies such as Agile and Lean",
+    "Data analysis and interpretation",
+    "Technical product knowledge relevant to the industry",
+    "Strong communication and stakeholder management",
+    "Leadership abilities",
+    "Strategic thinking and problem-solving"
+   ],
+   "documents": [],
+   "fit": 4,
+   "fit_reason": "Matches the Senior Product Manager abroad target criteria for the US, though relocation details are not explicitly confirmed.",
+   "source": "ziprecruiter.com",
+   "jd_text": "Title: Avathon Senior Product Manager Job in Pleasanton, CA\n**Avathon** is the leading Industrial AI autonomy platform, helping customers across heavy industries -- energy, mining, manufacturing, aerospace, defense, and logistics -- accelerate the journey toward autonomous operations. Our platform is built on a Computational Knowledge Graph foundation that contextualizes and connects operational data across siloed systems, bringing together time series, structured, unstructured, and machine vision data to power AI-driven applications in asset performance management, supply chain intelligence, visual AI, and global trade management. **Cutting-Edge AI Innovation** -- Join a team at the forefront of AI, developing groundbreaking solutions that shape the future. We are hiring a Senior Product Manager to own Logistics, Transportation and Global Trade Management on the Avathon platform. Your job is to turn this into a product with a clear roadmap. This is a product management role in Product Engineering, not a customer delivery role. Pay for this position is based on a number of factors including geographic location and may vary depending on job-related knowledge, skills, and experience. **Location:** This role is not remote. Q:What skills or qualities help someone succeed as a Senior Product Manager? A:To succeed as a Senior Product Manager, key technical skills include proficiency in product development methodologies (e.g., Agile, Lean), data analysis and interpretation, and technical product knowledge relevant to the industry or domain. Soft skills such as strong communication, stakeholder management, and leadership abilities, as well as traits like adaptability, strategic thinking, and problem-solving, are also crucial for success in this role. By combining these technical and soft skills, Senior Product Managers can effectively drive product vision, prioritize features, and collaborate with cross-functional teams to deliver successful products that meet customer needs and drive business growth. Q:What is the career path for a Senior Product Manager? A:A Senior Product Manager's typical career progression involves starting as a Product Manager, then advancing to Senior Product Manager, and eventually leading to roles such as Product Director or VP of Product. Key opportunities for skill development include mastering product strategy, stakeholder management, and data-driven decision-making, as well as developing expertise in areas like market analysis, customer development, and technical product development.",
+   "found_on": "2026-12-09",
+   "ai": true
+  },
+  {
+   "id": "fe0a6ecd7371",
+   "category": "Abroad",
+   "title": "Banking Product Owner/Product Manager - Contract",
+   "organization": "Crosstide",
+   "location": "Newcastle, UK",
+   "work_type": "Hybrid",
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": "£450-£700 a day",
+   "experience": "Mid to senior level",
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://www.freelancermap.com/project/banking-product-owner-product-manager-contract",
+   "apply_url": null,
+   "how_to_apply": "Apply via the freelancermap platform.",
+   "summary": "This is a contract role for a Product Owner or Product Manager to deliver digital products in savings, lending, payments, or wealth. The role requires regular on-site presence in Newcastle, UK.",
+   "requirements": [
+    "Banking domain experience",
+    "Experience in savings, lending, payments, or wealth",
+    "Track record of digital delivery",
+    "Agile methodology experience",
+    "Right to work in the UK"
+   ],
+   "documents": [],
+   "fit": 3,
+   "fit_reason": "The candidate has strong banking and product experience, but the role is a contract position requiring on-site presence in the UK, which may pose visa/relocation challenges.",
+   "source": "freelancermap.com",
+   "jd_text": "# Banking Product Owner/Product Manager - Contract\n\nCrosstide\n\n## Description\n\nThe role\n\nWe're hiring experienced banking Product Owners and Product Managers to shape and deliver digital products across savings, lending, payments and wealth.\n\nYou'll own the product vision and backlog for your area and work closely with delivery teams, stakeholders and channel partners. The goal is simple: get better products in front of customers and partners, faster.\n\nThese are contract roles inside IR35, paying £450-£700 a day depending on experience. You'll need to spend regular time with the team in Newcastle (expenses paid).\n\nWhat you'll do\n\n- Own the product backlog: write clear user stories, set priorities and accept delivered work\n- Act as the voice of the customer and the business within agile delivery teams\n- Work with channel partners, such as savings platforms and mortgage brokers, to understand their needs and improve their experience\n- Turn business and regulatory requirements into practical digital solutions\n- Track product performance and use data to decide what to build next\n- Keep senior stakeholders informed on progress, risks and trade-offs\n\nWhat we're looking for\n\nYou'll be a mid to senior level product professional with banking domain experience in **at least one** of these areas:\n\n- **Savings**\n- **Lending:** mortgages or commercial lending\n- **Payments**\n- **Wealth**\n\nYou'll also bring:\n\n- Experience working with channel partners, such as savings platforms or mortgage brokers\n- A track record of digital delivery as a Product Owner or Product Manager\n- Confidence working in agile teams and managing a backlog\n- Strong stakeholder skills, from delivery teams up to senior leadership\n- The ability to work on site in Newcastle as required\n\nPlease note, successful applicants will require background checks including right to work, adverse financial check and global sanctions/criminal records.",
+   "found_on": "2026-12-09",
+   "ai": true
+  },
+  {
+   "id": "eb653268989b",
+   "category": "Abroad",
+   "title": "Manager, Product Management",
+   "organization": "DKSH",
+   "location": "Petaling Jaya, Malaysia",
+   "work_type": null,
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": null,
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://jobs.dksh.com/job/Petaling-Jaya-Manager-Product-Management-10-47301/60731444",
+   "apply_url": "https://jobs.dksh.com/talentcommunity/apply/60731444/?locale=en",
+   "how_to_apply": "Apply online through the DKSH careers portal.",
+   "summary": "The Manager, Product Management plans, organizes, and implements marketing activities for DKSH's Healthcare business in Malaysia. This is a 6-month contract role focused on product management, P&L ownership, and trade marketing.",
+   "requirements": [
+    "Degree in any field",
+    "Experience in the Healthcare industry is an added advantage",
+    "Willingness to travel as required by the scope of the role",
+    "Openness to a 6-month contract engagement"
+   ],
+   "documents": [],
+   "fit": 3,
+   "fit_reason": "It is a product management manager role abroad in Malaysia, matching the candidate's senior product background, though in a 6-month contract healthcare context.",
+   "source": "jobs.dksh.com",
+   "jd_text": "# Title: Manager Product Management\n\nPetaling Jaya, 10, MY, 47301\n\n**About the Role**\n\nThe Manager, Product Management plans, organizes, and implements marketing activities in line with department marketing objectives for DKSH's Healthcare business in Malaysia, integrating directions from brand clients and local requirements across advertising and promotions, product management, and trade marketing. This is a 6-month contract role that offers a meaningful opportunity to contribute to brand growth and client success across a dynamic portfolio.\n\nWhat You Will Deliver\n\n- Manage the Profit and Loss (P&L) of appointed agencies within the assigned portfolio, ensuring yearly preset objectives are met through the execution of sound marketing strategies and plans\n- Execute the approved Marketing Working Budget (MWB), optimizing allocated funds to build brand awareness and drive brand sell-through effectively\n- Continuously strengthen mutually beneficial trading relationships with clients by enhancing value and consistently meeting agreed objectives\n- Resourcefully gather market trends, market share data, and competitive information to gauge the effectiveness of marketing activities and inform strategic planning\n- Ensure an optimum balance across all marketing activities, including: -\n- \\- Brand building exercises such as media advertising, Public Relations (PR) and event sponsorships, product launches, and sampling\n- \\- Product and category education through internal and external product training and webinars\n- \\- Trade marketing activities including Point-of-Sale Materials (POSM) deployment, promoters, fixtures, display stands, planograms, and trade campaigns\n- \\- Consumer marketing initiatives such as sampling, bundle buys, gift-with-purchase, and digital and e-commerce platforms\n- Translate marketing activities into measurable increases in sell-through and strengthened market share\n- Ensure all marketing activities are within the allocated Advertising and Promotions (A&P) budget determined for relevant agencies\n- Ensure pre-financing of marketing activities on behalf of clients is recovered within agreed terms\n- Liaise closely with clients to secure full or partial funding for ad-hoc marketing activities\n- Work closely with the sales team on retailer trading terms negotiations to ensure trade investments and expected sales returns are in line with department profit objectives\n- Serve as the custodian of the brand's image at retail level, determining and upholding merchandising standards\n- Study and determine the most effective and cost-implementable form of POSM to raise product visibility and highlight product Unique Selling Propositions (USPs) in trade\n- Conduct and make available scheduled product training sessions for internal teams and external stakeholders\n- Administrative duties and coordination tasks as required\n\n**What You Bring**\n\n- Degree in any field\n- Experience in the Healthcare industry is an added advantage\n- Willingness to travel as re",
+   "found_on": "2026-12-09",
+   "ai": true
+  },
   {
    "id": "8f598f318728",
    "category": "Remote",
