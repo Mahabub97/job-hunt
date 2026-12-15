@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-14T20:19+06:00",
+ "updated_at": "2026-12-16T01:36+06:00",
  "last_run": {
-  "at": "2026-12-14T20:19+06:00",
-  "new": 13,
+  "at": "2026-12-16T01:36+06:00",
+  "new": 4,
   "sources": [
    {
     "source": "Bangladesh Bank e-recruitment",
@@ -14,27 +14,19 @@
    },
    {
     "source": "Web search",
-    "status": "29 searches, 144 results"
+    "status": "29 searches, 157 results"
    },
    {
     "source": "Remotive",
-    "status": "12 listings, 0 match your titles and accept Bangladesh"
+    "status": "11 listings, 0 match your titles and accept Bangladesh"
    },
    {
     "source": "Jobicy",
-    "status": "50 listings, 1 match your titles and accept Bangladesh"
+    "status": "50 listings, 0 match your titles and accept Bangladesh"
    },
    {
     "source": "AI",
-    "status": "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a"
-   },
-   {
-    "source": "AI",
-    "status": "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a"
-   },
-   {
-    "source": "AI",
-    "status": "Checked 58 of 58 results with 16 AI calls (gemini-3.1-flash-lite, gemini-3.5-flash-lite)"
+    "status": "Checked 51 of 51 results with 10 AI calls (gemini-3.5-flash-lite)"
    },
    {
     "source": "Alerts",
@@ -43,6 +35,145 @@
   ]
  },
  "jobs": [
+  {
+   "id": "8306021fa705",
+   "category": "Private",
+   "title": "Asst. Manager / Manager, Innovation",
+   "organization": "upay",
+   "location": "Dhaka, Bangladesh",
+   "work_type": "Full Time",
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": "Minimum 6 to 8 years of relevant experience, including at least 3 years in fintech, MFS, digital banking",
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://bdrecruit.net/job/asst-manager-manager-innovation-upay",
+   "apply_url": null,
+   "how_to_apply": null,
+   "summary": "This role involves managing product innovation and strategy initiatives within the fintech and MFS sector in Dhaka. The candidate will drive product development and execute digital financial services strategies.",
+   "requirements": [
+    "Minimum 6 to 8 years of relevant experience",
+    "At least 3 years in fintech, MFS, or digital banking"
+   ],
+   "documents": [],
+   "fit": 5,
+   "fit_reason": "The candidate has about 6 years of product experience in Bangladesh and a strong background that fits this fintech product/innovation manager role well.",
+   "source": "bdrecruit.net",
+   "jd_text": "Dhaka, BangladeshFull TimeProduct Management ... Minimum 6 to 8 years of relevant experience, including at least 3 years in fintech, MFS, digital banking,",
+   "found_on": "2026-12-16",
+   "ai": true
+  },
+  {
+   "id": "e8cd1446ff83",
+   "category": "Abroad",
+   "title": "Senior Product Manager, Amazon Now",
+   "organization": "Amazon",
+   "location": "Bengaluru, Karnataka, India",
+   "work_type": null,
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": "5+ years of product or program management, product marketing, business development or technology experience",
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://in.linkedin.com/jobs/view/senior-product-manager-amazon-now-at-amazon-4478799315",
+   "apply_url": null,
+   "how_to_apply": "Apply online through the LinkedIn job posting.",
+   "summary": "You will own the systems and product roadmap for Amazon Now, deciding what products to buy, how much, from whom, and when to ensure fast delivery and fresh food with less waste. Responsibilities include defining the product vision, driving the full product lifecycle, collaborating across functions, leveraging data, and integrating generative AI tools.",
+   "requirements": [
+    "5+ years of product or program management, product marketing, business development or technology experience",
+    "Bachelor's degree or equivalent",
+    "Experience owning/driving roadmap strategy and definition",
+    "Experience with feature delivery and tradeoffs of a product"
+   ],
+   "documents": [],
+   "fit": 4,
+   "fit_reason": "Your extensive background as a Senior Product Manager matches the role's seniority and product ownership requirements, though it is based in India rather than your preferred relocation countries.",
+   "source": "in.linkedin.com",
+   "jd_text": "### Senior Product Manager, Amazon Now\n\n# Senior Product Manager, Amazon Now\n\n#### [Amazon](https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name) Bengaluru, Karnataka, India Over 200 applicants [See who Amazon has hired for this role](https://www.linkedin.com/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fsearch%2Fresults%2Fpeople%2F%3FfacetCurrentCompany%3D1586%26title%3DSenior%2BProduct%2BManager&emailAddress=&fromSignIn=&trk=public_jobs_see-who-was-hired_people-search-link_face-pile-cta)\n\n[Amazon](https://www.linkedin.com/company/amazon?trk=public_jobs_topcard-org-name)Bengaluru, Karnataka, India\n\nSee who Amazon has hired for this role\n\n**Description**\n\nAn Amazon Now customer in India orders tomatoes and milk and gets them in 10 minutes. Behind that order, someone decided what to buy, how much, from whom and when. These products lasts only 1 to 3 days. Demand changes every hour. Get the tooling right and customers get fresh food with less waste. You will own the systems that make these calls.\n\nKey job responsibilities\n\n- Define and own the product vision, strategy, and roadmap by working backward from customer needs, articulating clear problem statements, and aligning stakeholders across engineering, design, finance, and operations on priorities and trade-offs.\n- Drive the full product lifecycle from ideation through launch and post-launch optimization, defining success criteria and key performance indicators, monitoring operational health, and iterating based on usage data and customer feedback.\n- Collaborate across multiple functional areas to deliver for the customer, influencing without authority to build alignment among teams with different priorities and resolving competing demands through clear communication and sound judgment.\n- Leverage data, customer research, and market analysis to inform product decisions, proactively seeking new insights from usage patterns, support tickets, and competitive trends to ensure the product stays aligned with evolving customer needs.\n- Evaluate and integrate generative AI tools and emerging technologies where appropriate to accelerate development cycles, improve decision-making, and unlock new forms of innovation within your product area.\n\n**Basic Qualifications**\n\n- 5+ years of product or program management, product marketing, business development or technology experience\n- Bachelor's degree or equivalent\n- Experience owning/driving roadmap strategy and definition\n- Experience with feature delivery and tradeoffs of a product\n\n**Preferred Qualifications**\n\n- Experience in influencing senior leadership through data driven insights\n- Experience working across functional teams and senior stakeholders\n\nnull\n\n**Company**- ASSPL - Karnataka\n\nJob ID: A10576706\n\n- ### Seniority level\n  \n  Mid-Senior level\n- ### Employment type\n  \n  Full-time\n- ### Industries\n  \n  Software Development\n\nReferrals increase your chances of interviewing at Amazon by 2x\n\n[See who you know](https://www.li",
+   "found_on": "2026-12-16",
+   "ai": true
+  },
+  {
+   "id": "3695f3c14a31",
+   "category": "Remote",
+   "title": "Senior Product Manager - Self service cloud",
+   "organization": "Elastic",
+   "location": "Remote",
+   "work_type": "Remote",
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": "$128k – $203k",
+   "experience": "4+ years of Product Management experience with deep technical products",
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://wellfound.com/jobs/5287260-senior-product-manager-self-service-cloud",
+   "apply_url": null,
+   "how_to_apply": "Apply through the Wellfound job platform.",
+   "summary": "The Product Manager will lead critical areas within self-service cloud growth, empowering self-service customers and trial users to be successful. Responsibilities include defining the vision and roadmap for onboarding, trial experience, and product engagement analytics.",
+   "requirements": [
+    "4+ years of Product Management experience with deep technical products",
+    "Strong background and experience with Product Led Growth",
+    "Demonstrated experience with self-service cloud services",
+    "Data-driven approach to product decisions"
+   ],
+   "documents": [],
+   "fit": 4,
+   "fit_reason": "You have over 6 years of product management experience and this is a remote Senior Product Manager role, though it requires deep technical cloud/SaaS product background.",
+   "source": "wellfound.com",
+   "jd_text": "![Avatar for Elastic](https://wellfound.com/cdn-cgi/image/width=128,height=128,fit=scale-down,gravity=0.5x0.5,quality=90,format=auto/https://photos.wellfound.com/startups/i/188254-a3cca18e6b45e903b5c9b7a8e9b344f1-medium_jpg.jpg?buster=1589626505)\n\n- B2B\n- Public StagePublicly traded company\n- Top InvestorsThis company has received a significant amount of investment from top investors\n\n# Senior Product Manager - Self service cloud\n\n- $128k – $203k\n- |Remote ( )\n- |4 years of exp\n- |Full Time\n\n## About the job\n\nElastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\n### **What is The Role**\n\nThe Product Manager will lead critical areas within self-service cloud growth, empowering self-service customers and trial users to be successful. This role specifically focuses on human user onboarding and agents onboarding, directly influencing the successful growth of Elastic Cloud.\n\n### **What You Will Be Doing**\n\n- Define the vision and roadmap for self service cloud growth, encompassing: onboarding and trial experience, product features adoption and trial activation, customer interviews and churn analysis, product engagement analytics and email nurturing.\n- Partnering with engineering leads to prioritizing technical investments and establishing realistic delivery timelines.\n- Collaborate with downstream Elastic solution teams (Observability, Security, Enterprise Search) to understand their specific onboarding flows and trial experience.\n- Drive technical decision-making regarding onboarding, activation, expansion and retention of self-service customers.\n- Interface with customers and trial users to gather feedback on trial experience.\n- Collaborate with Sales & Marketing on competitive positioning and brand awareness.\n- Drive native integrations with 3rd party developers platforms.\n\n### What You Bring\n\n- 4+ years of Product Management experience with deep technical products.\n- Strong background and experience with Product Led Growth.\n- Demonstrated experience with self-service cloud services, having shipped products that provide self-service trials.\n- Data-driven approach to product decisions, with experience in product adoption and analysis.\n- Strong communication skills, capable of cross function collaborations and alignment.\n- Experience with globally distributed teams and asynchronous collaboration.\n\n### Bonus Points\n\n- Direct experience with Elasticsearch or similar search/database te",
+   "found_on": "2026-12-16",
+   "ai": true
+  },
+  {
+   "id": "0595132deb3d",
+   "category": "Abroad",
+   "title": "Senior Product Manager",
+   "organization": "Tech in Asia",
+   "location": "Vietnam or Indonesia",
+   "work_type": null,
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": "5-8 years in product management or growth at a fast-paced company",
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://builtin.com/job/senior-product-manager/13179579",
+   "apply_url": null,
+   "how_to_apply": "Apply online through the job posting platform.",
+   "summary": "Tech in Asia is seeking a Senior Product Manager to drive user and revenue growth, shape product strategy, and own execution end-to-end. The role involves working closely with engineering, design, data, and editorial teams in Vietnam or Indonesia.",
+   "requirements": [
+    "5-8 years in product management or growth at a fast-paced company",
+    "Fluent, clear English communicator",
+    "Data-driven and analytical",
+    "Full ownership and self-starter with a growth mindset",
+    "User-obsessed with strong judgment and taste"
+   ],
+   "documents": [],
+   "fit": 3,
+   "fit_reason": "It is a Senior Product Manager role abroad in Southeast Asia matching the candidate's 6 years of experience, but it is in media/publishing rather than travel-tech or fintech.",
+   "source": "builtin.com",
+   "jd_text": "![https://static.builtin.com/cdn-cgi/image/f=auto,fit=scale-down,w=200,h=200/dist/images/company-logo-fallback.png Logo](https://static.builtin.com/cdn-cgi/image/f=auto,fit=scale-down,w=200,h=200/dist/images/company-logo-fallback.png)\n\n## Tech in Asia\n\n# Senior Product Manager\n\n**The Role**\n\nWe're looking for a Senior Product Manager to drive our user and revenue growth. Reporting to the Editor in Chief, you'll shape the product strategy and own its execution end-to-end — building product that creates real value for readers and, through that, grows our audience and revenue. Subscriptions are a core lever, but not the only one: you'll also help us R&D new revenue streams, and there are exciting ideas to explore here alongside the EIC. You'll make an impact from Day 1 and quickly become a key player in our journey.\n\nYou're **data-driven and user-obsessed** — you turn qualitative and quantitative signals into insightful action plans, and you talk to users constantly to know what they actually need. You're close to the data yourself and back your point of view with evidence. And you use AI as a force multiplier — directing and sharpening what it produces with your own taste and judgment, not deferring to it.\n\nYou'll work closely with the engineering, design, data, and editorial teams to make it happen.\n\n- Location: Vietnam or Indonesia\n- Arrangement: Individual Contributor reporting to Editor in Chief\n\n**Responsibilities**\n\n- Lead growth strategy — plan, execute, and optimize the strategies that grow our audience and revenue, subscriptions among them, and influence the strategic direction overall.\n- R&D new revenue streams — explore, prototype, and validate new ways for the product to create value and generate revenue, in close collaboration with the Editor in Chief.\n- Own the roadmap and its alignment — turn the publication's direction into a prioritized product roadmap, with clear tradeoffs, and keep stakeholders aligned.\n- Build the experimentation roadmap — design experiments that validate hypotheses and generate the insights that drive user and revenue growth.\n- Monitor, analyze, adjust — track progress against goals, run gap analysis, and propose the adjustments that keep growth sustainable.\n- Be the expert on our users — dive deep into customer data and insight; know this audience better than anyone.\n- Ship with engineering — deliver the pipeline on time and to a high quality bar, then read results honestly and iterate or cut.\n\n**Minimum Qualifications**\n\n- Fluent, clear English communicator — you can express complex ideas succinctly and persuasively in written and spoken English. Our team operates in English, and you'll be expected to demonstrate this through the hiring process.\n- 5-8 years in product management or growth at a fast-paced company, owning a product area and shipping outcomes.\n- Data-driven and analytical — you think through complex, ambiguous problems, track and interpret data, and turn it into a strategy that moves metrics.\n- ",
+   "found_on": "2026-12-16",
+   "ai": true
+  },
   {
    "id": "ff1864c8e3c9",
    "category": "Abroad",
@@ -1158,41 +1289,6 @@
    "ai": true
   },
   {
-   "id": "6d45cd48c98b",
-   "category": "Private",
-   "title": "Manager – Brand Strategy & Communication",
-   "organization": "Nagad Limited",
-   "location": "Dhaka",
-   "work_type": "On-site",
-   "posted": "2026-12-09",
-   "application_start": null,
-   "deadline": "2026-12-14",
-   "vacancies": null,
-   "salary": null,
-   "experience": "8 to 9 years",
-   "age_limit": "At least 28 years",
-   "max_age_years": null,
-   "age_as_of": null,
-   "fee": null,
-   "url": "https://bdrecruit.net/job/manager-brand-strategy-communication-nagad",
-   "apply_url": "https://bdjobs.com/jobs/details/1565036",
-   "how_to_apply": "Apply online through Nagad’s circular on bdjobs.com.",
-   "summary": "Nagad Limited is hiring a Manager for Brand Strategy & Communication in Dhaka to lead integrated brand campaigns and go-to-market strategies. The role involves managing end-to-end marketing communications across multiple channels and working with cross-functional teams.",
-   "requirements": [
-    "Bachelor / Honours degree",
-    "8 to 9 years of experience (minimum 7 years of relevant experience)",
-    "Experience in fintech, MFS, banking or another regulated category is highly preferred",
-    "Strategic brand management, consumer insights and campaign ROI measurement"
-   ],
-   "documents": [],
-   "fit": 3,
-   "fit_reason": "It is a relevant managerial marketing role in a leading MFS in Dhaka, though the candidate's background is primarily in product management.",
-   "source": "bdrecruit.net",
-   "jd_text": "[← All jobs]()\n\n![Nagad Limited](https://bdrecruit.net/wp-content/uploads/wp-job-board-pro-uploads/_job_logo/2026/06/Nagad-Limited-150x150.png)\n\n[Nagad is hiring]()\n\n# Manager – Brand Strategy & Communication | Nagad\n\nVerified by bdRecruit · posted 9 Dec 2026\n\nbdRecruit only shares this vacancy. You apply on the employer's own page and no sign-up is needed here.\n\n### Job Description\n\n**Position:** Manager – Brand Strategy & Communication**Company:** Nagad Limited**Job Location:** Dhaka**Job Type:** Full Time**Deadline:** 14 December 2026**Experience:** 8 to 9 years**Education:** Bachelor / Honours\n\n## About the Role\n\nNagad is hiring a Manager – Brand Strategy & Communication in its Marketing division to lead integrated brand campaigns.\n\n## Key Responsibilities\n\n- Oversee end-to-end marketing communication across ATL, BTL, Digital, PR, Social Media and Experiential channels\n- Plan and execute large-scale national campaigns and flagship brand initiatives\n- Develop go-to-market strategies for new products and services with cross-functional teams\n- Drive integrated marketing initiatives that support growth and customer acquisition\n- Manage creative, media, production and research agencies and evaluate them against KPIs\n\n## Requirements\n\n- Bachelor / Honours degree\n- 8 to 9 years of experience (minimum 7 years of relevant experience)\n- Experience in fintech, MFS, banking or another regulated category is highly preferred\n- Strategic brand management, consumer insights and campaign ROI measurement\n- Age at least 28 years\n\n## About Nagad\n\nNagad is one of Bangladesh’s largest mobile financial services.\n\n## How to Apply\n\nInterested candidates can apply through the apply online through Nagad’s circular on bdjobs.com using the **Apply Now** button. The application deadline is **14 December 2026**. Before you apply, make sure your CV is ATS friendly and tailored to this role.\n\n## Source\n\n**Source:** [linkedin.com](https://www.linkedin.com/feed/update/urn:li:activity:7535994018032287746/) (where we found this vacancy)**Official link:** [bdjobs.com](https://bdjobs.com/jobs/details/1565036), apply online through Nagad’s circular on bdjobs.com  \nDetails may change; the official circular is final.\n\n![bdrecruit_web slider](https://bdrecruit.net/wp-content/uploads/2026/08/bdrecruit___web-slider-01.jpg-1024x154.jpeg \"Manager - Brand Strategy & Communication | Nagad 1\")\n\nGet your CV ready before you apply\n\n- [Pick a CV template for marketing and brand jobs](https://cvbuilder.bdrecruit.net/templates/marketing)\n- [Test your CV against ATS filters, free](https://cvbuilder.bdrecruit.net/app/review)\n- [CV or resume: which one employers here expect](https://cvbuilder.bdrecruit.net/blog/cv-vs-resume-bangladesh)\n\nIn the bdRecruit CV builder, writing and previewing cost nothing; the PDF download is from BDT 99.\n\n**Check your CV's ATS score**\n\nUpload your CV to the bdRecruit ATS Score Checker and get a score out of 100, with each finding quoting the line it is about. You can al",
-   "found_on": "2026-12-11",
-   "ai": true
-  },
-  {
    "id": "78b4957dfadf",
    "category": "Abroad",
    "title": "Product Manager - Oncology",
@@ -1926,36 +2022,6 @@
    "fit_reason": "The candidate's senior-level experience and background in finance/banking make them a strong fit for this complex financial product role.",
    "source": "wellfound.com",
    "jd_text": "![Avatar for Juniper Square](https://wellfound.com/cdn-cgi/image/width=128,height=128,fit=scale-down,gravity=0.5x0.5,quality=90,format=auto/https://photos.wellfound.com/startups/i/841840-a162ea072d655417e0e1b7d16bbc2318-medium_jpg.jpg?buster=1485997370)\n\n- B2B\n- Scale StageRapidly increasing operations\n- Top InvestorsThis company has received a significant amount of investment from top investors\n- +2\n\n# Senior Product Manager, GPX\n\n- $170k – $210k\n- |Remote ( ) •\n- |Full Time\n\nNot Available\n\n## About the job\n\n### **About Juniper Square**\n\nPrivate markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. We’re the Operations Partner trusted by 2,300+ GPs, unifying technology, data, and fund administration services into a single platform that helps GPs move faster, make better decisions, and scale with precision. With $300B+ under administration and 700,000+ LPs on platform, we’ve built the scale to match our ambition. And with JunieAI, our purpose-built AI platform, we’re reimagining how private markets operate, embedding intelligence across every workflow. Founder-led since 2014, backed by $350M+ in funding, and now 1,000+ employees strong, we’re building a company designed to shape the future of private markets for decades to come.\n\nOur culture is built for people who want to do ambitious, meaningful work alongside exceptionally talented teammates. We think like owners, move with urgency, and take pride in solving hard problems that truly matter to our customers and the future of private markets. We believe the best ideas come from open debate, deep collaboration, and diverse perspectives, which is why we believe transparency is the default and feedback makes us stronger. If you’re energized by high standards, rapid growth, and the opportunity to help define a category at a pivotal moment, come join us!\n\n*Juniper Square offers employees a variety of ways to work, ranging from a fully remote experience to working full-time in one of our physical offices. We invest heavily in* *digital-firstoperations, allowing our teams to collaborate effectively across 27 U.S. states, 2 Canadian Provinces, India, Luxembourg, and England. We also have physical offices in San Francisco, New York City, Mumbai and Bangalore for employees who prefer to work in an office some or all of the time.*\n\nFor this role, candidates in the San Francisco Bay Area are preferred who are able to be in the office 2-3 times per week. Candidates outside the Bay Area are expected to travel 1-2 times per quarter to San Francisco during the work week.\n\n### **About your role**\n\nWe're looking for an experienced product manager to join the GPX Product team. GPX owns the workflows and experiences between GPs and their investors (LPs, or Limited Partners) across the life of an investment: from raising a fund and working through investor diligence, to the subscription itself, through the years ",
-   "found_on": "2026-12-08",
-   "ai": true
-  },
-  {
-   "id": "060702d3ed55",
-   "category": "Bank",
-   "title": "Senior Executive (General)",
-   "organization": "State Bank of India Bangladesh Operations",
-   "location": "Bangladesh",
-   "work_type": null,
-   "posted": null,
-   "application_start": null,
-   "deadline": "2026-12-15",
-   "vacancies": "05",
-   "salary": null,
-   "experience": null,
-   "age_limit": null,
-   "max_age_years": null,
-   "age_as_of": null,
-   "fee": null,
-   "url": "https://students.bd/en/job/state-bank-of-india-bangladesh-operations-job-circular-2026",
-   "apply_url": null,
-   "how_to_apply": "Apply online via Bdjobs.",
-   "summary": "State Bank of India Bangladesh Operations is hiring a Senior Executive (General) with 05 vacancies. Candidates can apply online through Bdjobs by December 15, 2026.",
-   "requirements": [],
-   "documents": [],
-   "fit": 4,
-   "fit_reason": "This is a bank officer-level role in Bangladesh open to general graduates, matching the candidate's interest in banking opportunities.",
-   "source": "students.bd",
-   "jd_text": "State Bank of India Bangladesh Operations Job Circular 2026 for Senior Executive (General) with 05 vacancies. Apply online via Bdjobs by 15 December 2026.",
    "found_on": "2026-12-08",
    "ai": true
   },
