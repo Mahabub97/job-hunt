@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-16T01:36+06:00",
+ "updated_at": "2026-12-16T17:46+06:00",
  "last_run": {
-  "at": "2026-12-16T01:36+06:00",
+  "at": "2026-12-16T17:46+06:00",
   "new": 4,
   "sources": [
    {
@@ -18,7 +18,7 @@
    },
    {
     "source": "Remotive",
-    "status": "11 listings, 0 match your titles and accept Bangladesh"
+    "status": "12 listings, 0 match your titles and accept Bangladesh"
    },
    {
     "source": "Jobicy",
@@ -26,7 +26,7 @@
    },
    {
     "source": "AI",
-    "status": "Checked 51 of 51 results with 10 AI calls (gemini-3.5-flash-lite)"
+    "status": "Checked 50 of 50 results with 10 AI calls (gemini-3.5-flash-lite)"
    },
    {
     "source": "Alerts",
@@ -139,6 +139,42 @@
    "ai": true
   },
   {
+   "id": "f63a44ef9ffe",
+   "category": "Abroad",
+   "title": "Senior Product Manager - HealthTech business to consumer build",
+   "organization": "Resource Management",
+   "location": "New York, NY",
+   "work_type": "Hybrid",
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": "$170,000–$210,000 base salary",
+   "experience": "5–8 years of professional experience, including at least 2 years in a Product Management role",
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://www.linkedin.com/jobs/view/senior-product-manager-healthtech-business-to-consumer-build-at-resource-management-4500902291",
+   "apply_url": null,
+   "how_to_apply": "Apply through the LinkedIn job posting.",
+   "summary": "Resource Management is recruiting a Senior Product Manager for a growing healthcare technology company in New York. The role involves owning product discovery, roadmap prioritization, and driving B2C growth initiatives.",
+   "requirements": [
+    "5–8 years of professional experience, including at least 2 years in a Product Management role",
+    "Experience working in an early-stage or high-growth startup environment",
+    "Demonstrated success taking products from discovery through launch",
+    "Strong customer discovery and user research skills",
+    "Comfort working with data and using SQL"
+   ],
+   "documents": [],
+   "fit": 4,
+   "fit_reason": "It is a Senior Product Manager role matching the exact title and seniority criteria, though location is in the US (New York) rather than the preferred Asian/European hubs.",
+   "source": "linkedin.com",
+   "jd_text": "### Senior Product Manager - HealthTech business to consumer build\n\n#### Resource Management New York, NY 22 hours ago 25 applicants\n\n## Join or sign in to save this job\n\nJoin to save **Senior Product Manager - HealthTech business to consumer build** at **Resource Management**\n\nor\n\nNew to LinkedIn? [Join now](https://www.linkedin.com/signup/cold-join?source=jobs_registration&session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fview%2Fsenior-product-manager-healthtech-business-to-consumer-build-4500902291&trk=public_jobs_topcard-save_contextual-sign-in-modal_join-link)\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s [User Agreement](https://www.linkedin.com/legal/user-agreement?trk=linkedin-tc_auth-button_user-agreement), [Privacy Policy](https://www.linkedin.com/legal/privacy-policy?trk=linkedin-tc_auth-button_privacy-policy), and [Cookie Policy](https://www.linkedin.com/legal/cookie-policy?trk=linkedin-tc_auth-button_cookie-policy).\n\n**New York, NY | Hybrid | $170,000–$210,000 base salary**\n\nWe're working with a rapidly growing, venture-backed healthcare technology company transforming mental healthcare for autistic and neurodivergent adults.\n\nThe company delivers specialized, insurance-covered mental health services, combining technology, clinical expertise and community to improve access to care and meaningful patient outcomes.\n\nWith strong year-over-year growth, millions in annual revenue and a nationwide network of hundreds of clinicians, the company is entering an exciting next phase of expansion.\n\nThe Opportunity\n\nWe're looking for a hands-on Senior Product Manager to help shape and scale the company's product organization.\n\nThis is an opportunity to take meaningful ownership of product strategy, discovery, prioritization and execution in a fast-moving environment. You'll work closely with leadership, engineering, design and operational teams to identify opportunities, understand customer needs and translate business objectives into impactful product solutions.\n\nYou'll have significant autonomy and the opportunity to influence the product roadmap as the business continues to scale.\n\nWhat You'll Do\n\n- Own product discovery, prioritization and execution across multiple initiatives.\n- Partner closely with engineering, design, leadership and business stakeholders to define product strategy and roadmap priorities.\n- Conduct customer interviews, user research and discovery to identify unmet needs and product opportunities.\n- Translate business goals and customer insights into clear product requirements and actionable development plans.\n- Use data, analytics and SQL to evaluate product performance, identify opportunities and inform decisions.\n- Drive growth initiatives focused on customer acquisition, engagement, retention and operational efficiency.\n- Leverage AI tools and emerging technologies to accelerate research, prototyping and product development.\n- Bring structure, clarity and accountability to cross-functional prod",
+   "found_on": "2026-12-16",
+   "ai": true
+  },
+  {
    "id": "0595132deb3d",
    "category": "Abroad",
    "title": "Senior Product Manager",
@@ -171,6 +207,108 @@
    "fit_reason": "It is a Senior Product Manager role abroad in Southeast Asia matching the candidate's 6 years of experience, but it is in media/publishing rather than travel-tech or fintech.",
    "source": "builtin.com",
    "jd_text": "![https://static.builtin.com/cdn-cgi/image/f=auto,fit=scale-down,w=200,h=200/dist/images/company-logo-fallback.png Logo](https://static.builtin.com/cdn-cgi/image/f=auto,fit=scale-down,w=200,h=200/dist/images/company-logo-fallback.png)\n\n## Tech in Asia\n\n# Senior Product Manager\n\n**The Role**\n\nWe're looking for a Senior Product Manager to drive our user and revenue growth. Reporting to the Editor in Chief, you'll shape the product strategy and own its execution end-to-end — building product that creates real value for readers and, through that, grows our audience and revenue. Subscriptions are a core lever, but not the only one: you'll also help us R&D new revenue streams, and there are exciting ideas to explore here alongside the EIC. You'll make an impact from Day 1 and quickly become a key player in our journey.\n\nYou're **data-driven and user-obsessed** — you turn qualitative and quantitative signals into insightful action plans, and you talk to users constantly to know what they actually need. You're close to the data yourself and back your point of view with evidence. And you use AI as a force multiplier — directing and sharpening what it produces with your own taste and judgment, not deferring to it.\n\nYou'll work closely with the engineering, design, data, and editorial teams to make it happen.\n\n- Location: Vietnam or Indonesia\n- Arrangement: Individual Contributor reporting to Editor in Chief\n\n**Responsibilities**\n\n- Lead growth strategy — plan, execute, and optimize the strategies that grow our audience and revenue, subscriptions among them, and influence the strategic direction overall.\n- R&D new revenue streams — explore, prototype, and validate new ways for the product to create value and generate revenue, in close collaboration with the Editor in Chief.\n- Own the roadmap and its alignment — turn the publication's direction into a prioritized product roadmap, with clear tradeoffs, and keep stakeholders aligned.\n- Build the experimentation roadmap — design experiments that validate hypotheses and generate the insights that drive user and revenue growth.\n- Monitor, analyze, adjust — track progress against goals, run gap analysis, and propose the adjustments that keep growth sustainable.\n- Be the expert on our users — dive deep into customer data and insight; know this audience better than anyone.\n- Ship with engineering — deliver the pipeline on time and to a high quality bar, then read results honestly and iterate or cut.\n\n**Minimum Qualifications**\n\n- Fluent, clear English communicator — you can express complex ideas succinctly and persuasively in written and spoken English. Our team operates in English, and you'll be expected to demonstrate this through the hiring process.\n- 5-8 years in product management or growth at a fast-paced company, owning a product area and shipping outcomes.\n- Data-driven and analytical — you think through complex, ambiguous problems, track and interpret data, and turn it into a strategy that moves metrics.\n- ",
+   "found_on": "2026-12-16",
+   "ai": true
+  },
+  {
+   "id": "8a7e924ede8e",
+   "category": "Abroad",
+   "title": "Product Marketing Manager",
+   "organization": "AsiaVerify",
+   "location": "Singapore",
+   "work_type": "Hybrid",
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": "circa S$85,000–S$128,000",
+   "experience": null,
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://builtin.com/job/product-marketing-manager/13193452",
+   "apply_url": null,
+   "how_to_apply": "Apply directly through the Built In job posting page.",
+   "summary": "AsiaVerify is seeking a Product Marketing Manager in Singapore to act as the bridge between Product, Sales, and Marketing. The role involves leading product launches, defining messaging, and supporting commercial success.",
+   "requirements": [
+    "Act as a GTM partner across Product, Sales, and Marketing",
+    "Lead product launch planning and execution",
+    "Translate technical specifications into value propositions",
+    "Partner closely with sales to enable commercial success"
+   ],
+   "documents": [],
+   "fit": 3,
+   "fit_reason": "It is an abroad Product Marketing Manager role in Singapore, matching the target geography and title criteria, though the candidate's background is more product management than product marketing.",
+   "source": "builtin.com",
+   "jd_text": "![https://static.builtin.com/cdn-cgi/image/f=auto,fit=scale-down,w=200,h=200/dist/images/company-logo-fallback.png Logo](https://static.builtin.com/cdn-cgi/image/f=auto,fit=scale-down,w=200,h=200/dist/images/company-logo-fallback.png)\n\n## AsiaVerify\n\n# Product Marketing Manager\n\n**We’re Hiring**: Product Marketing Manager\n\n**Location**: UK / Singapore\n\n**Employment Type**: Full Time, Permanent\n\n**Salary:** £50,000–£75,000 per annum (UK) / circa S$85,000–S$128,000 (Singapore)\n\n**Workplace Type: Remote if UK, Hybrid if Singapore**\n\n**About the Role**\n\nAsiaVerify is a trusted KYB AI platform that empowers global organisations with real-time insights into 447 million companies across Asia-Pacific. We help our clients understand ownership structures, risk indicators, compliance exposure, and trust & transparency across Asian counterparties.\n\nThe Product Marketing Manager at AsiaVerify is the connective tissue between Product, Sales, and Marketing—owning the translation of product capability into compelling, market-ready value propositions.\n\nThis role ensures AsiaVerify’s products are launched with clarity, credibility, and commercial impact—supporting both major market launches and ongoing feature releases, while enabling Sales with the insights, messaging, and collateral required to win.\n\n**Requirements**\n\n**Core Responsibilities**\n\n**1. Go-to-Market Partnership & Product Launches**\n\n- Act as a GTM partner across Product, Sales, and Marketing\n\n<!--THE END-->\n\n- Lead product launch planning and execution, including:\n\n<!--THE END-->\n\n- Hard launches (major platform releases, new products, market expansions)\n\n<!--THE END-->\n\n- Soft launches (feature releases, enhancements, beta programs)\n\n<!--THE END-->\n\n- Define launch objectives, target audiences, messaging frameworks, and activation plans\n\n<!--THE END-->\n\n- Ensure launches are aligned with:\n\n<!--THE END-->\n\n- Commercial priorities\n\n<!--THE END-->\n\n- Product roadmaps\n\n<!--THE END-->\n\n- Market timing and customer needs\n\n**2. Product Positioning & Messaging**\n\n- Translate scoping documents, technical specifications, and feature lists into:\n\n<!--THE END-->\n\n- ICP-fit product narrative\n\n<!--THE END-->\n\n- Clear customer benefits\n\n<!--THE END-->\n\n- Differentiated value propositions\n\n<!--THE END-->\n\n- Outcome-led messaging\n\n<!--THE END-->\n\n- Own core product narratives, including:\n\n<!--THE END-->\n\n- What problem we solve best\n\n<!--THE END-->\n\n- Use-case messaging\n\n<!--THE END-->\n\n- Buyer-specific value stories\n\n<!--THE END-->\n\n- Problem-to-solution articulation\n\n<!--THE END-->\n\n- Maintain consistent messaging across all customer-facing channels\n\n**3. Sales Enablement & Commercial Support**\n\nPartner closely with Sales to enable commercial success through:\n\n- Product collateral\n\n<!--THE END-->\n\n- Sales decks and pitch materials\n\n<!--THE END-->\n\n- One-pagers, battlecards, and FAQs\n\n<!--THE END-->\n\n- Case studies\n\nSupport deal cycles by:\n\n- Clarifying product value in customer contexts\n\n<!--THE END-->\n\n- Helping",
+   "found_on": "2026-12-16",
+   "ai": true
+  },
+  {
+   "id": "6e6d49534543",
+   "category": "Abroad",
+   "title": "Product Marketing Manager",
+   "organization": "FoodChain ID Group Inc.",
+   "location": "Mumbai, India",
+   "work_type": "Hybrid",
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": "5–7+ years in product marketing",
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://revopscareers.com/job/foodchain-id-group-inc-product-marketing-manager-mumbai-maharashtra-india",
+   "apply_url": "https://foodchainidgroupinc.applytojob.com",
+   "how_to_apply": "Visit the application link provided to apply online.",
+   "summary": "FoodChain ID is hiring a Product Marketing Manager based in Mumbai to own regional go-to-market offers for India and Thailand. The role focuses on adapting global positioning, localizing campaigns, and managing regional product launches.",
+   "requirements": [
+    "5–7+ years in product marketing",
+    "Experience supporting India and preferably broader APAC",
+    "Understanding of regional buyer behaviour and go-to-market norms",
+    "Fluency in English"
+   ],
+   "documents": [],
+   "fit": 2,
+   "fit_reason": "It is an abroad Product Marketing Manager role in India, but the candidate has a core product management background rather than product marketing.",
+   "source": "revopscareers.com",
+   "jd_text": "## Role Overview\n\nIndividual contributor Product Marketing Manager role owning regional go-to-market offers for FoodChain ID’s India and Thailand business units. The role sits at the intersection of marketing, regional sales and operations, and is based in Mumbai with hybrid or remote work and office travel. It may expand into other Asian markets.\n\n## What You Will Do\n\nAdapt global positioning, messaging and launch plans for India and Thailand, own the regional launch calendar, and track launch performance. Lead regional event strategy, work with growth marketing on demand generation, and localize sales materials, content and campaigns. Monitor regulatory change, industry trends and competitors, and represent APAC’s needs in portfolio planning.\n\n## Why It Might Be a Fit\n\nSuits someone with 5–7+ years in product marketing, ideally in a Testing, Inspection or Certification business in food or agriculture, who is fluent in English and comfortable adapting global assets rather than building positioning from scratch. The role offers regional influence and the chance to shape companywide strategy. It requires travel within the region.\n\n## Requirements\n\n- 5–7+ years in product marketing\n- Experience supporting India and preferably broader APAC\n- Direct experience marketing to or working within India or Thailand\n- Understanding of regional buyer behaviour, business culture, and go-to-market norms across South and Southeast Asia\n- Fluency in English\n- Comfort adapting global positioning and assets to local market realities\n- Track record of building trust with regional sales and country leaders and influencing without direct authority\n- Exceptional written and verbal communication across cultures\n- Strong project management instincts\n- Ability to travel within the region\n\n## Benefits\n\n- Hybrid or remote work\n\nTo apply for this job please visit [foodchainidgroupinc.applytojob.com](https://revopscareers.com/go/324481/?t=6e5cbc5914bbf237).",
+   "found_on": "2026-12-16",
+   "ai": true
+  },
+  {
+   "id": "79befab798a2",
+   "category": "Private",
+   "title": "Manager / Senior Manager- Product Development (Leather Goods & Bags)",
+   "organization": "RFL Group",
+   "location": "Bangladesh",
+   "work_type": "On-site",
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": "1",
+   "salary": null,
+   "experience": "At least 5 Yrs",
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://bdjobs.com/h/company-insight/43950?tab=jobs",
+   "apply_url": null,
+   "how_to_apply": "Apply through the Bdjobs company insight page.",
+   "summary": "RFL Group is hiring a Manager or Senior Manager for Product Development focusing on leather goods and bags. The candidate will lead product development initiatives for the division.",
+   "requirements": [
+    "At least 5 years of experience"
+   ],
+   "documents": [],
+   "fit": 2,
+   "fit_reason": "While it is a senior product development management role in Bangladesh, it is in physical manufacturing (leather goods and bags) rather than digital product management.",
+   "source": "bdjobs.com",
+   "jd_text": "Manager / Senior Manager- Product Development (Leather Goods & Bags). RFL Group. Multiple Locations. /. Office. At least 5 Yrs Full Time 1 Positions. Deadline:",
    "found_on": "2026-12-16",
    "ai": true
   },
