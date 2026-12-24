@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-23T12:08+06:00",
+ "updated_at": "2026-12-24T12:15+06:00",
  "last_run": {
-  "at": "2026-12-23T12:08+06:00",
-  "new": 6,
+  "at": "2026-12-24T12:15+06:00",
+  "new": 2,
   "sources": [
    {
     "source": "Bangladesh Bank e-recruitment",
@@ -14,11 +14,11 @@
    },
    {
     "source": "Web search",
-    "status": "29 searches, 162 results"
+    "status": "29 searches, 158 results"
    },
    {
     "source": "Remotive",
-    "status": "13 listings, 0 match your titles and accept Bangladesh"
+    "status": "12 listings, 0 match your titles and accept Bangladesh"
    },
    {
     "source": "Jobicy",
@@ -26,7 +26,7 @@
    },
    {
     "source": "AI",
-    "status": "Checked 33 of 33 results with 7 AI calls (gemini-3.5-flash-lite)"
+    "status": "Checked 32 of 32 results with 7 AI calls (gemini-3.5-flash-lite)"
    },
    {
     "source": "Alerts",
@@ -35,6 +35,75 @@
   ]
  },
  "jobs": [
+  {
+   "id": "95c1439a2eba",
+   "category": "Private",
+   "title": "Product Manager",
+   "organization": "ADN DigiNet Limited",
+   "location": "Dhaka, Bangladesh",
+   "work_type": null,
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": "Open",
+   "salary": "Not disclosed",
+   "experience": "4–6 years of relevant experience in Product Management",
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://skill.jobs/jobs/product-manager-adn-telecom-Ixnm78gA",
+   "apply_url": null,
+   "how_to_apply": "Apply online through the Skill Jobs platform.",
+   "summary": "ADN DigiNet Limited is seeking a Product Manager to define product vision, strategy, and roadmaps while managing the end-to-end product development lifecycle. The role requires close collaboration with cross-functional teams to deliver scalable and user-centric products.",
+   "requirements": [
+    "Bachelor’s degree in CSE, Software Engineering, Business Administration, IT, or equivalent",
+    "4–6 years of relevant experience in Product Management in a technology organization",
+    "Experience managing software products throughout the product lifecycle",
+    "Experience in SaaS product development is an added advantage",
+    "Preference for experience in enterprise software, B2B, FinTech, MFS, or Banking"
+   ],
+   "documents": [],
+   "fit": 5,
+   "fit_reason": "The candidate has ~6 years of product management experience matching the 4-6 years requirement and a strong background in tech, making this a near-perfect match for a private sector Product Manager role in Dhaka.",
+   "source": "skill.jobs",
+   "jd_text": "![](https://prod.skill.jobs/media/logo/download_OdVIm7R_fIhBlcY.png)\n\nSalary\n\nNot disclosed\n\nType\n\nFull Time\n\nVacancies\n\nOpen\n\nIndustry\n\nTelecommunication, Software Company, Overseas Companies\n\nWarning\n\nSkill.jobs connects employers and job seekers. It is not responsible for any money exchanged between them — and it never asks you to pay to apply. If an employer asks for money, do not pay.\n\nHave a question?[Contact us](https://skill.jobs/contact-us).\n\n### Position Summary\n\n**ADN DigiNet Limited** is a leading technology company specializing in enterprise software engineering and digital transformation. We are seeking a capable and results-driven Product Manager to support our client through a resource augmentation engagement. The ideal candidate will be responsible for defining product vision, translating business requirements into actionable product strategies, and managing the end-to-end product development lifecycle. This role requires close collaboration with business stakeholders, design, engineering, and QA teams to ensure the successful delivery of user-centric, scalable, and commercially viable products. Experience working with **Software-as-a-Service (SaaS) products** will be considered a strong advantage.\n\n### Job Responsibilities\n\n- Define and communicate product vision, strategy, roadmap, and priorities aligned with business objectives.\n- Gather, analyze, and translate business requirements, user needs, and market insights into product specifications.\n- Manage and prioritize product backlogs based on business value, customer impact, and technical feasibility.\n- Prepare and maintain Product Requirement Documents (PRDs), user stories, acceptance criteria, and functional specifications.\n- Work closely with engineering, UI/UX, QA, and other cross-functional teams throughout the product development lifecycle.\n- Lead product planning, sprint prioritization, and release management in collaboration with development teams.\n- Monitor product performance through KPIs, user feedback, and data-driven insights to identify improvement opportunities.\n- Conduct market research, competitor analysis, and user research to identify market trends and product opportunities.\n- Ensure timely delivery of product features while maintaining quality, usability, and alignment with business requirements.\n- Coordinate product launches, feature rollouts, and post-release evaluations.\n- Communicate product updates, progress, risks, and dependencies to relevant stakeholders.\n- Continuously identify opportunities for product optimization, innovation, and improved user experience.\n\n### Educational Qualifications\n\n- Bachelor’s degree in Computer Science & Engineering (CSE), Software Engineering, Business Administration, Information Technology, or an equivalent discipline.\n\n### Additional Qualifications\n\n- 4–6 years of relevant experience in Product Management, preferably within a software development or technology-driven organization.\n- Hands-on experience managing softwa",
+   "found_on": "2026-12-24",
+   "ai": true
+  },
+  {
+   "id": "a8315c489c12",
+   "category": "Abroad",
+   "title": "Senior Product Manager - Salesforce",
+   "organization": "HomeToGo",
+   "location": "Berlin, Germany",
+   "work_type": "On-site",
+   "posted": "2026-12-20",
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": null,
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://www.instagram.com/p/DhK6Hx2lC-i",
+   "apply_url": "https://jobs.trythestack.co",
+   "how_to_apply": "Visit the provided link or source platform to apply for the role.",
+   "summary": "HomeToGo is hiring a Senior Product Manager - Salesforce based in Berlin. The role is featured in a European tech job compilation offering visa sponsorship and relocation.",
+   "requirements": [
+    "Experience as a Senior Product Manager",
+    "Familiarity with Salesforce"
+   ],
+   "documents": [],
+   "fit": 4,
+   "fit_reason": "It is a Senior Product Manager role abroad in Germany that explicitly offers visa sponsorship, matching the user's target geography and seniority.",
+   "source": "instagram.com",
+   "jd_text": "# The Stack 📍visa sponsorship tech jobs + tips on Instagram: \"5 European Tech Jobs Which Offer Sponsorship 🌍 1. Software Engineer – AI/ML Platform at Prima (Madri…\"\n\n5 European Tech Jobs Which Offer Sponsorship 🌍\n\n1. Software Engineer – AI/ML Platform at Prima (Madrid) 💰 €55k–75k/yr\n2. Senior Software Engineer, Fullstack at Affirm (Poland) 💰 PLN 308k–428k/yr\n3. Sr Software Engineer at ServiceNow (Dublin)\n4. Senior Product Manager at Salesforce (Dublin)\n5. Senior Product Manager - Salesforce at HomeToGo (Berlin)\n\nAutomate your job search, link in the bio + free FAANG CV template\n👉 Swipe to see each role (+16 more on jobs.trythestack.co)\n\n#visasponsorship #techjobs #europejobs #relocation #softwareengineer #hiring #jobsineurope\n\n[Image: Photo by The Stack 📍visa sponsorship tech jobs + tips on December 20, 2026.]\n\n[Image: Photo by The Stack 📍visa sponsorship tech jobs + tips on December 20, 2026. May be an image of crossword puzzle and text.]\n\n[Image: Photo by The Stack 📍visa sponsorship tech jobs + tips on December 20, 2026. May be an image of text.]\n\n[Image: Photo by The Stack 📍visa sponsorship tech jobs + tips on December 20, 2026. May be an image of text.]\n\n[Image: Photo by The Stack 📍visa sponsorship tech jobs + tips on December 20, 2026. May be a graphic of screen and text.]\n\n[Image: Photo by The Stack 📍visa sponsorship tech jobs + tips on December 20, 2026. May be a graphic of poster and text.]\n\n[Image: Photo by The Stack 📍visa sponsorship tech jobs + tips on December 20, 2026. May be a graphic of poster, magazine and text.]\n\n[Image: Photo by The Stack 📍visa sponsorship tech jobs + tips on December 20, 2026. May be a graphic of text.]\n\n- **Author:** [@the.stack.newsletter (The Stack 📍visa sponsorship tech jobs + tips)](https://www.instagram.com/the.stack.newsletter/)\n- **Posted:** 2026-12-20T12:31:05+00:00\n- **Type:** carousel_container\n- **Hashtags:** [#visasponsorship](https://www.instagram.com/explore/tags/visasponsorship/) [#techjobs](https://www.instagram.com/explore/tags/techjobs/) [#europejobs](https://www.instagram.com/explore/tags/europejobs/) [#relocation](https://www.instagram.com/explore/tags/relocation/) [#softwareengineer](https://www.instagram.com/explore/tags/softwareengineer/) [#hiring](https://www.instagram.com/explore/tags/hiring/) [#jobsineurope](https://www.instagram.com/explore/tags/jobsineurope/)\n- **Likes:** 0\n- **Comments:** 0\n- **Slides:** 7\n",
+   "found_on": "2026-12-24",
+   "ai": true
+  },
   {
    "id": "d3ac27c57bcf",
    "category": "Abroad",
@@ -4283,42 +4352,6 @@
    "ai": true
   },
   {
-   "id": "f2fe51a82fef",
-   "category": "Government",
-   "title": "Assistant Director and other posts",
-   "organization": "National Security Intelligence (NSI)",
-   "location": "Dhaka, Bangladesh",
-   "work_type": "On-site",
-   "posted": "2026-11-27",
-   "application_start": "2026-12-03",
-   "deadline": "2026-12-23",
-   "vacancies": "746",
-   "salary": "BDT 20,000-105,900 (Grade 9 to Grade 20)",
-   "experience": null,
-   "age_limit": "18-32 years as of 1 November 2026",
-   "max_age_years": 32.0,
-   "age_as_of": "2026-11-01",
-   "fee": "BDT 50, 100 or 200 depending on the post",
-   "url": "https://morejobsbd.com/government-jobs/2233/national-security-intelligence-nsi-job-circular",
-   "apply_url": "https://ndr.teletalk.com.bd",
-   "how_to_apply": "Submit applications online through the official Teletalk recruitment portal.",
-   "summary": "National Security Intelligence (NSI) has published a recruitment circular for 746 vacancies across 17 categories, including Grade 9 positions suitable for graduates. Qualified candidates from all districts can apply online.",
-   "requirements": [
-    "Educational qualifications ranging from JSC, SSC, HSC, to Bachelor's and Master's degrees depending on the post",
-    "Age between 18 to 32 years as of 1 November 2026"
-   ],
-   "documents": [
-    "Scanned photograph",
-    "Signature"
-   ],
-   "fit": 5,
-   "fit_reason": "This government recruitment circular includes 9th grade positions such as Assistant Director open to master's graduates.",
-   "source": "morejobsbd.com",
-   "jd_text": "The **National Security Intelligence (NSI) Job Circular 2026** has been published, announcing a total of 746 vacancies across 17 different job categories under the National Security Intelligence of Bangladesh. According to the recruitment announcement published on 27 November 2026, qualified male and female candidates from all districts of Bangladesh can apply for the available positions, subject to the specific requirements of each post.\n\nThis recruitment offers employment opportunities for candidates with educational qualifications ranging from JSC and SSC to HSC, bachelor's and master's degrees. The available positions include Assistant Director, Field Officer, Field Staff, Office Assistant-cum-Computer Typist, Office Support Staff, Computer Operator, Driver and several other technical and administrative posts.\n\nThe online application process will begin on **3 December 2026 at 8:00 PM** and continue until **23 December 2026 at 8:00 PM**. Candidates must submit their applications through the official Teletalk recruitment portal. The last date for paying the application fee is 26 December 2026 at 8:00 PM.\n\nIn this article, you will find the complete NSI Job Circular 2026 information, including the vacancy distribution, post-wise educational qualifications, salary grades, age requirements, application fees, online application instructions, SMS payment procedure, examination process and required documents.\n\nBefore applying, candidates should review the important recruitment information to understand the available vacancies, eligibility requirements and application schedule.\n\n| Information | Details |\n|---|---|\n| Organization | National Security Intelligence (NSI) |\n| Job Circular | NSI Job Circular 2026 |\n| Job Category | Government Job |\n| Total Categories | 17 |\n| Total Vacancies | 746 |\n| Job Location | Dhaka (Segunbagicha) |\n| Educational Qualification | JSC, SSC, HSC, Bachelor's and Master's Degree, depending on the post |\n| Eligible Districts | All districts of Bangladesh |\n| Age Limit | 18–32 years as of 1 November 2026, subject to applicable exceptions |\n| Salary Scale | Grade 9 to Grade 20 |\n| Salary Range | BDT 20,000–105,900 (basic pay scale) |\n| Application Fee | BDT 50, 100 or 200, depending on the post, plus applicable charges |\n| Circular Publication Date | 27 November 2026 |\n| Application Start Date | 3 December 2026 at 8:00 PM |\n| Application Deadline | 23 December 2026 at 8:00 PM |\n| Last Date for Fee Payment | 26 December 2026 at 8:00 PM |\n| Application Method | Online |\n| Application Website | ndr.teletalk.com.bd |\n| Official Website | nsi.gov.bd |\n| Advertisement Source | Daily Jugantor |\n\nApplicants should carefully follow the application schedule. Missing the online application deadline or failing to pay the required fee within the permitted period may result in an incomplete application.\n\n| Event | Date and Time |\n|---|---|\n| Circular Publication | 27 November 2026 |\n| Online Application Starts | 3 December 2026, 8:00 PM |\n",
-   "found_on": "2026-12-04",
-   "ai": true
-  },
-  {
    "id": "75bc84b11b39",
    "category": "Abroad",
    "title": "Senior Manager, Product Manager - Bank Marketing Adtech",
@@ -4785,39 +4818,6 @@
    "fit_reason": "The candidate holds an MBA in Finance & Banking and matches all educational, age, and grade criteria for this central bank Assistant Director position.",
    "source": "students.bd",
    "jd_text": "# Bangladesh Bank Job Circular 2026 - Assistant Director Apply Online\n\nBangladesh Bank [Website](https://www.bb.org.bd)\n\n150\n\nFull-time\n\nBDT 44,000 - 1,05,900/month (Grade 9)\n\nAnywhere in Bangladesh\n\n21 to 32 Years (as of 01/11/2026)\n\n27 December 2026 (30 days left)\n\nBDT 200 (via Bangla QR)\n\n![Bangladesh Bank Job Circular 2026 - Assistant Director Apply Online - Bangladesh Bank Job Circular 2026](https://students.bd/assets/bangladesh-bank-job-circular-2026-assistant-director-apply-online-1795801114225.avif \"Bangladesh Bank Job Circular 2026 - Assistant Director Apply Online | Bangladesh Bank\")\n\nInformation verified from official circular & career portal | Last update: 27 November 2026\n\n## Bangladesh Bank Job Circular 2026 at a Glance\n\n### Why Should You Apply for This Job?\n\n- Prestigious career opportunities at Bangladesh Bank with excellent job stability and growth prospects.\n- Attractive salary and allowances in accordance with the National Pay Scale or competitive institutional structure.\n- Extensive recruitment scope across diverse qualifications for eligible candidates nationwide.\n\n| Organization | Bangladesh Bank |\n|---|---|\n| Sector / Category | Bank |\n| Job Location | Anywhere in Bangladesh |\n| Post Categories | 01 Category |\n| Total Vacancies | 150 Posts (Subject to change) |\n| Job Type | Bank Job |\n| Age Limit | 21 to 32 Years (as of 01 November 2026) |\n| Educational Requirements | 4-Year Honours or Bachelor's with Master's degree in any subject |\n| Salary & Benefits | BDT 44,000 - 1,05,900 (Grade 9, National Pay Scale 2026) |\n| Application Fee | BDT 200 (Non-refundable, via Bangla QR) |\n| Source | Official Website (erecruitment.bb.org.bd) |\n| Reference / Memo No | 90/2026 |\n| Application Deadline | 27 December 2026 |\n| Application Method | Apply Online |\n\n## Full Description & Responsibilities\n\n**Bangladesh Bank** (Human Resources Department-1, Recruitment and Outsourcing Wing, Head Office, Motijheel, Dhaka) has published a recruitment circular (Circular No: 90/2026, Date: 26 November 2026) inviting applications from permanent citizens of Bangladesh for the post of **Assistant Director**.\n\n### Positions (Total 150 Vacancies)\n\n#### 1. Assistant Director Grade 9\n\n**Department:** Bangladesh Bank **Salary:** BDT 44,000 - 1,05,900 (National Pay Scale 2026) & other admissible benefits **Vacancies:** 150 (subject to increase or decrease)\n\n- **Educational Qualification:** 4-year Honours degree from a recognized university after passing HSC/equivalent from a recognized board, OR a Bachelor's degree with a Master's degree in any subject from a recognized university (combined duration of Bachelor's and Master's must be at least 4 years).\n- **Academic Results:** Must have at least two First Divisions/Classes or equivalent GPA/CGPA in SSC and higher-level examinations. Third Division/Class or equivalent GPA/CGPA at any stage of academic life is not acceptable.\n- **Equivalence Certificate:** Candidates with O' Level, A' Level, or foreign university ",
-   "found_on": "2026-11-28",
-   "ai": true
-  },
-  {
-   "id": "d61ba26c6cb2",
-   "category": "Government",
-   "title": "Assistant Director",
-   "organization": "National Security Intelligence (NSI)",
-   "location": "Bangladesh",
-   "work_type": "On-site",
-   "posted": null,
-   "application_start": null,
-   "deadline": "2026-12-23",
-   "vacancies": "158",
-   "salary": "44,000-1,05,000",
-   "experience": null,
-   "age_limit": null,
-   "max_age_years": null,
-   "age_as_of": null,
-   "fee": null,
-   "url": "https://www.jugantor.com/job-seek/1191072",
-   "apply_url": null,
-   "how_to_apply": "Apply online through the designated job portal before the deadline.",
-   "summary": "National Security Intelligence is hiring Assistant Directors for grade 9 positions. This government role is suitable for graduates with relevant degrees.",
-   "requirements": [
-    "Grade 9 position",
-    "Assistant Director role"
-   ],
-   "documents": [],
-   "fit": 4,
-   "fit_reason": "This is a 9th-grade government Assistant Director position open to graduates matching the candidate's public-sector job search criteria.",
-   "source": "jugantor.com",
-   "jd_text": "সহকারী পরিচালক. Advertisement. পদসংখ্যা: ১৫৮টি. বেতন গ্রেড: ৯. বেতনস্কেল: ৪৪,০০০-১,০৫",
    "found_on": "2026-11-28",
    "ai": true
   },
