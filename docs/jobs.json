@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-26T12:01+06:00",
+ "updated_at": "2026-12-27T11:53+06:00",
  "last_run": {
-  "at": "2026-12-26T12:01+06:00",
-  "new": 6,
+  "at": "2026-12-27T11:53+06:00",
+  "new": 3,
   "sources": [
    {
     "source": "Bangladesh Bank e-recruitment",
@@ -14,11 +14,11 @@
    },
    {
     "source": "Web search",
-    "status": "29 searches, 145 results"
+    "status": "29 searches, 149 results"
    },
    {
     "source": "Remotive",
-    "status": "12 listings, 0 match your titles and accept Bangladesh"
+    "status": "11 listings, 0 match your titles and accept Bangladesh"
    },
    {
     "source": "Jobicy",
@@ -26,7 +26,11 @@
    },
    {
     "source": "AI",
-    "status": "Checked 49 of 49 results with 10 AI calls (gemini-3.5-flash-lite)"
+    "status": "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a"
+   },
+   {
+    "source": "AI",
+    "status": "Checked 28 of 28 results with 9 AI calls (gemini-3.1-flash-lite, gemini-3.5-flash-lite)"
    },
    {
     "source": "Alerts",
@@ -35,6 +39,110 @@
   ]
  },
  "jobs": [
+  {
+   "id": "ee64f45558dc",
+   "category": "Abroad",
+   "title": "Global Payments Modernisation Product Manager – Domestic Rails (Senior Vice President)",
+   "organization": "Citi",
+   "location": "London, England, United Kingdom",
+   "work_type": "Hybrid",
+   "posted": "2026-12-22",
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": "Highly experienced",
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://jobs.citi.com/job/london/global-payments-modernisation-product-manager-domestic-rails-senior-vice-president/287/104927163152",
+   "apply_url": null,
+   "how_to_apply": "Apply online through the Citi Careers portal.",
+   "summary": "Citi is seeking a Senior Vice President to lead the modernisation of global domestic payment rails, specifically ACH and RTGS. The role owns the global product strategy, target-state architecture, and delivery governance.",
+   "requirements": [
+    "Extensive experience in product management, particularly in payments or domestic rails",
+    "Strong understanding of ACH and RTGS systems",
+    "Experience defining global product strategy and target-state architecture",
+    "Familiarity with ISO 20022 and clearing systems"
+   ],
+   "documents": [],
+   "fit": 4,
+   "fit_reason": "Great match for a senior payments product manager role abroad with visa/relocation context, though it is at the SVP level.",
+   "source": "jobs.citi.com",
+   "jd_text": "![](https://tbcdn.talentbrew.com/company/287/cms/v3/img/banners/section-3/section3-sm-job-details.webp)\n\n# Global Payments Modernisation Product Manager – Domestic Rails (Senior Vice President)\n\n## Job Req Id:\n\n261016834\n\n## Location(s):\n\nLondon, England, United Kingdom\n\n## Job Type:\n\nHybrid\n\n## Posted:\n\nDec. 22, 2026\n\n## Job Overview\n\nCiti is seeking a highly experienced and motivated Senior Vice President (SVP) to join our Payments Modernisation Product team and lead the modernisation of our **domestic payment rails, specifically ACH and RTGS**, on a global basis. This is a rare opportunity to define the target-state architecture for a critical global service. You will also set the strategy for how that architecture is deployed across Citi's footprint.\n\nBy joining Citi, you will become part of a global organisation whose mission is to serve as a trusted partner to our clients by responsibly providing financial services that enable growth and economic progress.\n\n# Team / Role Overview\n\nThe Payments Modernisation Product Team is central to Citi's multi-year Payments Modernisation programme. It works alongside Local Country, Clearing, Cross Border and Digital Asset Product teams, and in close partnership with Technology, Operations and Sales.\n\nDomestic rails are the foundation of our clearing franchise. They are also among the most operationally demanding systems we run. They must be always on, resilient, scalable and cost-efficient, and they must meet the differing regulatory and scheme requirements of each market.\n\nThis SVP role owns the **global product strategy and delivery discipline for ACH and RTGS modernisation**. You will define what the target end-state platform looks like, how markets are sequenced and deployed, and how delivery is governed through Citi's AI-first Product Development Lifecycle (AIPDLC).\n\n# What you'll do\n\n## 1. Global strategy and target-state vision\n\n- Define and own the **global modernisation strategy for ACH and RTGS**. This includes the business case, the product vision, the multi-year roadmap and the measurable outcomes (resilience, cost-to-serve, time-to-market, client experience).\n\n<!--THE END-->\n\n- Articulate the **target end-state platform** for domestic rails, covering:\n\n<!--THE END-->\n\n- the common global core versus local market components;\n\n<!--THE END-->\n\n- the product and functional capability model;\n\n<!--THE END-->\n\n- the standards and data model to adopt (e.g. ISO 20022);\n\n<!--THE END-->\n\n- integration patterns with clients, schemes and central banks, and with internal services such as validation, sanctions and fraud screening, liquidity, routing and reporting.\n\n<!--THE END-->\n\n- Run continuous gap analysis between current and future state. Use it to drive build/buy/reuse decisions, rationalise legacy platforms, and plan their retirement.\n\n<!--THE END-->\n\n- Develop and maintain the **market tiering strategy (Tier 1, Tier 2 and Tier 3)**. This sets the rollout sequence, the depth of build, the deployment",
+   "found_on": "2026-12-27",
+   "ai": true
+  },
+  {
+   "id": "5757cc2f61e4",
+   "category": "Abroad",
+   "title": "Senior Product Manager (AI)",
+   "organization": "Pepper",
+   "location": "Mumbai, Maharashtra, India",
+   "work_type": "On-site",
+   "posted": null,
+   "application_start": null,
+   "deadline": null,
+   "vacancies": null,
+   "salary": null,
+   "experience": null,
+   "age_limit": null,
+   "max_age_years": null,
+   "age_as_of": null,
+   "fee": null,
+   "url": "https://in.linkedin.com/jobs/view/senior-product-manager-ai-at-pepper-4462790198",
+   "apply_url": null,
+   "how_to_apply": "Apply through the LinkedIn job posting.",
+   "summary": "Pepper is looking for a Senior Product Manager to own a core surface of Atlas, its agentic operating system for mar-tech. The role requires building AI workflows, agents, and automations for marketing and growth teams.",
+   "requirements": [
+    "Experience as a Senior Product Manager",
+    "Passion for mar-tech and marketing ecosystems",
+    "Ability to write crisp product specs and run product discovery",
+    "Comfort with Service as a Software thinking"
+   ],
+   "documents": [],
+   "fit": 4,
+   "fit_reason": "Matches the Senior Product Manager criteria and is located in India, open to foreign applicants though on-site.",
+   "source": "in.linkedin.com",
+   "jd_text": "### Senior Product Manager (AI)\n\n# Senior Product Manager (AI)\n\n#### [Pepper](https://www.linkedin.com/company/pepperinc?trk=public_jobs_topcard-org-name) Mumbai, Maharashtra, Indien Mehr als 200 Bewerbungen [Sehen Sie, wen Pepper für diese Position eingestellt hat](https://www.linkedin.com/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fsearch%2Fresults%2Fpeople%2F%3FfacetCurrentCompany%3D13611585%26title%3DProduktmanager&emailAddress=&fromSignIn=&trk=public_jobs_see-who-was-hired_people-search-link_face-pile-cta)\n\n[Pepper](https://www.linkedin.com/company/pepperinc?trk=public_jobs_topcard-org-name)Mumbai, Maharashtra, Indien\n\nSehen Sie, wen Pepper für diese Position eingestellt hat\n\nWe are building Atlas, Pepper's agentic operating system, and we want a Senior Product Manager who loves mar-tech to own a core surface of it and ship fast.\n\n**About Pepper**\n\nPepper is the Agentic Organic Growth System that drives outcomes. Today's fastest-growing companies trust Pepper to drive growth via SEO and AI-search, combining strategy, AI agents, and embedded expert operators. We drive content-led growth for 2,500+ industry leaders, including Amazon, Google, Unilever, Atlassian, HSBC, Instacart, ITC, and Xiaomi.\n\nWe are organic growth infrastructure for the AI era. AI search rewrote the rules of discovery, SEO tools did not catch up, and agencies did not reskill. Pepper was built for this new layer, where strategy, agents, and operators work as one system, and where we own outcomes rather than just dashboards or deliverables. Atlas is the agentic operating system that powers it all.\n\n**About the role**\n\nWe are looking for a Senior Product Manager to own a meaningful surface of Atlas, driving it from discovery through launch and iteration inside a fast-paced, customer-obsessed organization.\n\nYou should be genuinely excited about mar-tech and the marketing ecosystems that teams work in. The best person for this role finds the marketing stack interesting in its own right: how marketers plan, create, optimize, and measure, and how an agentic system can change all of it. You will be building product for marketers and growth teams, so understanding their world deeply matters.\n\nThis role rewards both depth and speed. The ambition is long-term and transformational, but the cadence is fast. We want someone who thinks sharply, ships quickly, and iterates in tight loops.\n\nIt also involves real change management. You will work closely with our services teams and their operational workflows, encoding how expert work actually gets done into product. Comfort with Service as a Software thinking, where software and agents transform how a service is delivered, is a strong plus.\n\nThis role is based out of Pepper's Mumbai office in Andheri East and is on-site.\n\n**What you will own**\n\n- Own a core surface of Atlas end to end, from discovery and definition through launch and iteration.\n- Write crisp product specs that identify the problem, set goals, and define success ",
+   "found_on": "2026-12-27",
+   "ai": true
+  },
+  {
+   "id": "abba660dc16b",
+   "category": "Bank",
+   "title": "Trainee Assistant Officer (Cash)",
+   "organization": "Southeast Bank",
+   "location": "Bangladesh",
+   "work_type": "On-site",
+   "posted": "2026-12-24",
+   "application_start": null,
+   "deadline": "2026-12-31",
+   "vacancies": null,
+   "salary": "BDT 26,000, then 30,000; 39,000 on confirmation",
+   "experience": null,
+   "age_limit": "Up to 32 years (as on 31 Dec 2026)",
+   "max_age_years": 32.0,
+   "age_as_of": "2026-12-31",
+   "fee": null,
+   "url": "https://www.facebook.com/groups/thecvguy/posts/2173895406600698",
+   "apply_url": "https://thecvguy.net/bank-jobs/southeast-bank-trainee-assistant-officer-cash-2026/",
+   "how_to_apply": "Apply online through the provided link.",
+   "summary": "Southeast Bank is hiring a Trainee Assistant Officer (Cash) to handle cash operations and banking services. Candidates will undergo a structured training period with a starting salary of BDT 26,000 before confirmation.",
+   "requirements": [
+    "Graduates of any recognised university",
+    "GPA 4.00 in SSC and HSC; CGPA 2.50",
+    "Age up to 32 years as on 31 Dec 2026"
+   ],
+   "documents": [],
+   "fit": 2,
+   "fit_reason": "It is a bank officer-level position open to graduates, but the role is cash operations rather than product or digital banking, and the candidate is an MBA with senior product management experience.",
+   "source": "facebook.com",
+   "jd_text": "# Daily Job updates - The CV Guy on Facebook: \"Southeast Bank is Hiring Trainee Assistant Officer (Cash) Requirements: • Graduates of any recognise…\"\n\nSoutheast Bank is Hiring Trainee Assistant Officer (Cash)\n\nRequirements:\n\n• Graduates of any recognised university\n\n• GPA 4.00 in SSC and HSC; CGPA 2.50\n\n• Age up to 32 years (as on 31 Dec 2026)\n\n• Salary: BDT 26,000, then 30,000; 39,000 on confirmation\n\n• Deadline: 31 December 2026\n\n✅ Apply Now: link in the first comment\n\nN.B. The CV Guy is a vacancy promotion platform connecting job seekers and recruiters and is not affiliated with Southeast Bank. This vacancy was collected from public, verified sources. To have it removed, please contact our team and we will take it down.\n\n#SoutheastBank #BankJobs #TraineeAssistantOfficer #FreshersJobs #JobsInBangladesh #JobCircular2026 #TheCVGuy\n\n[Image: May be a graphic of text]\n\n- **Author:** Daily Job updates - The CV Guy\n- **Group:** [Vacancy Announcement BD (Freshers & Experienced) by thecvguy.net](https://www.facebook.com/groups/thecvguy/)\n- **Posted:** 2026-12-24T18:14:05+00:00\n- **Shared link:** <https://www.facebook.com/photo.php?fbid=122214801626771778&set=gm.2173895406600698&type=3>\n- **Links:** <https://www.facebook.com/photo.php?fbid=122214801626771778&set=gm.2173895406600698&type=3>\n- **Reactions:** 15\n- **Comment count:** 1\n- **Shares:** 4\n- **Privacy:** Public group\n\n## Comments\n\n- **Daily Job updates - The CV Guy**: ✅ Apply Now: https://thecvguy.net/bank-jobs/southeast-bank-trainee-assistant-officer-cash-2026/ __ MTO বা trainee position এ apply করার আগে CV টা একটু গুরুত্ব দিয়ে তৈরি করো। তোমার academic background, analytical skills, leadership আর relevant achievements যেন recruiter সহজেই বুঝতে পারেন। CV তৈরি করতে সাহায্য নাও The CV Guy এর expert team থেকে। WhatsApp: wa.me/+8801817118571\n",
+   "found_on": "2026-12-27",
+   "ai": true
+  },
   {
    "id": "db4e76f57535",
    "category": "Bank",
